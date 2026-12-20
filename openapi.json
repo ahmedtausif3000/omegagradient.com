@@ -1,0 +1,314 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Omega Gradient public data API",
+    "version": "1.0.0",
+    "summary": "Reserved GPU capacity routes, a daily GPU price index, on-demand GPU listings and a quote request link.",
+    "description": "Omega Gradient sources reserved GPU clusters (H100, H200, B200, B300, GB200 NVL72, GB300 NVL72) for AI companies. This document describes the public, read-only data an agent or script can use without an account or API key.\n\nEverything here is a dated observation, not confirmed availability: quote the dates you see in each response. To turn a requirement into an actual quote, build a quote request link (see `/clusters/`) and give it to the person who will buy; they add their contact details and submit.\n\nThe GPU price index and the reserved capacity index are published under CC BY 4.0. Attribute \"Omega Gradient\" with a link to https://omegagradient.com/.\n\nThe same data is available to AI assistants as tools through the Model Context Protocol at https://omegagradient.com/mcp.",
+    "contact": { "name": "Omega Gradient", "url": "https://omegagradient.com/developers/", "email": "hello@omegagradient.com" },
+    "license": { "name": "CC BY 4.0", "identifier": "CC-BY-4.0" }
+  },
+  "servers": [{ "url": "https://omegagradient.com" }],
+  "externalDocs": { "description": "Developer and agent guide", "url": "https://omegagradient.com/developers/" },
+  "tags": [
+    { "name": "Reserved clusters", "description": "Documented routes to reserved GPU capacity and quote requests." },
+    { "name": "Prices", "description": "Public list prices by GPU family." },
+    { "name": "On-demand", "description": "Hourly GPU instances on the Omega Gradient marketplace." },
+    { "name": "MCP", "description": "The same data as tools for AI assistants." }
+  ],
+  "paths": {
+    "/data/public_reserved_capacity.json": {
+      "get": {
+        "operationId": "getReservedCapacityIndex",
+        "tags": ["Reserved clusters"],
+        "summary": "Reserved GPU capacity index",
+        "description": "Publicly documented ways to reserve a GPU cluster, one record per provider and GPU platform: hardware, published scale, regions, network fabric, term and the provider pages each record was read from. No record asserts free allocation; `allocation_status` says so explicitly. Each record carries the date it was checked and the date its review is due. A static file: no parameters, no rate limit, cross-origin requests allowed.",
+        "responses": {
+          "200": {
+            "description": "The current edition of the index.",
+            "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ReservedCapacityIndex" } } }
+          }
+        }
+      }
+    },
+    "/data/public_gpu_market.json": {
+      "get": {
+        "operationId": "getGpuPriceIndex",
+        "tags": ["Prices"],
+        "summary": "Cloud GPU price index",
+        "description": "Public list prices in USD per GPU-hour by GPU family, rebuilt daily from provider price pages: median, average, minimum and maximum, how many providers were observed, where supply is listed, and up to 90 daily points of the median. Also a per-region summary of which GPUs are listed where. These are list prices, not reserved-contract prices. A static file: no parameters, no rate limit, cross-origin requests allowed.",
+        "responses": {
+          "200": {
+            "description": "The latest daily build of the index.",
+            "content": { "application/json": { "schema": { "$ref": "#/components/schemas/GpuPriceIndex" } } }
+          }
+        }
+      }
+    },
+    "/api/market/catalog": {
+      "get": {
+        "operationId": "listOnDemandListings",
+        "tags": ["On-demand"],
+        "summary": "On-demand GPU listings",
+        "description": "GPU instances available to rent by the hour on the Omega Gradient marketplace right now, cheapest first, up to 500. Listings are provider-anonymous. Prices are in US cents per hour for the whole instance: divide by `gpuCount` for a per-GPU rate. The list changes every few minutes and the response is not cacheable. Call it from a server: browsers on other origins are not allowed to read it.",
+        "responses": {
+          "200": {
+            "description": "Current listings.",
+            "content": { "application/json": { "schema": { "$ref": "#/components/schemas/OnDemandCatalog" } } }
+          }
+        }
+      }
+    },
+    "/clusters/": {
+      "get": {
+        "operationId": "openQuoteRequestForm",
+        "tags": ["Reserved clusters"],
+        "summary": "Quote request link (for a person to open)",
+        "description": "Not a data endpoint: this is the reserved-cluster request page. Add the parameters below to build a link that opens the form with the requirement already filled in, append `#request`, and give the link to the person who will buy. They check it, add their name, company and business email, and submit. Nothing is sent until they do.\n\nNever put a name, email address or phone number in the link: the form asks the person for those directly, and text that looks like contact details is ignored.\n\nExample: `https://omegagradient.com/clusters/?gpu_model=B300&gpu_count=128&term_months=36&region=US+East&start=Q2+2027&workload=pretraining&utm_source=agent&utm_medium=api#request`",
+        "parameters": [
+          { "name": "gpu_model", "in": "query", "description": "GPU platform. Anything else leaves the field for the person to choose.", "schema": { "type": "string", "enum": ["H100", "H200", "B200", "B300", "GB200 NVL72", "GB300 NVL72", "Flexible / advise"] } },
+          { "name": "gpu_count", "in": "query", "description": "Number of GPUs (not nodes or racks), or a range such as `64-128`.", "schema": { "type": "string", "pattern": "^[0-9]{1,7}(-[0-9]{1,7})?$" }, "example": "128" },
+          { "name": "term_months", "in": "query", "description": "Committed term in months. `0` means a block shorter than a month.", "schema": { "type": "integer", "minimum": 0, "maximum": 120 } },
+          { "name": "region", "in": "query", "description": "Preferred region, free text.", "schema": { "type": "string", "maxLength": 160 }, "example": "US East" },
+          { "name": "start", "in": "query", "description": "Target start date or window, free text.", "schema": { "type": "string", "maxLength": 160 }, "example": "Q2 2027" },
+          { "name": "workload", "in": "query", "description": "Main workload.", "schema": { "type": "string", "enum": ["pretraining", "finetuning", "inference", "hpc", "mixed"] } },
+          { "name": "notes", "in": "query", "description": "Other requirements: interconnect, storage, security, budget, anything already quoted. No contact details.", "schema": { "type": "string", "maxLength": 1200 } },
+          { "name": "via", "in": "query", "description": "Which assistant built the link. Prefills the form's optional \"How did you find us?\" answer.", "schema": { "type": "string", "enum": ["chatgpt", "claude", "perplexity", "other"] } },
+          { "name": "utm_source", "in": "query", "description": "Set to `agent` so Omega Gradient can tell agent-built requests apart. Letters, digits and `.`, `-`, `~`, `:`, `+` only: a value with an underscore is discarded.", "schema": { "type": "string", "pattern": "^[a-zA-Z0-9][a-zA-Z0-9.~:+-]*$" }, "example": "agent" },
+          { "name": "utm_medium", "in": "query", "description": "How the link was built, for example `api` or `mcp`. Same character rule as `utm_source`.", "schema": { "type": "string", "pattern": "^[a-zA-Z0-9][a-zA-Z0-9.~:+-]*$" }, "example": "api" }
+        ],
+        "responses": {
+          "200": { "description": "The request page, as HTML, for a person to read and submit.", "content": { "text/html": { "schema": { "type": "string" } } } }
+        }
+      }
+    },
+    "/mcp": {
+      "post": {
+        "operationId": "callMcp",
+        "tags": ["MCP"],
+        "summary": "Model Context Protocol endpoint",
+        "description": "A stateless MCP server over Streamable HTTP for AI assistants. No authentication. One JSON-RPC 2.0 message per POST; the reply is a single JSON object. It speaks protocol version 2026-07-28 and, for older clients, the `initialize` handshake of 2025-03-26, 2025-06-18 and 2025-11-25. Most people add the URL to an MCP client instead of calling it by hand.\n\nTools: `get_reserved_capacity_routes`, `get_gpu_price_index`, `compare_reserved_quotes`, `search_on_demand_listings`, `create_quote_brief`. All are read-only. `create_quote_brief` returns a quote request link and sends nothing.",
+        "parameters": [
+          { "name": "MCP-Protocol-Version", "in": "header", "description": "Protocol version of this request. Required for 2026-07-28, where it must equal the version in the body's `_meta`.", "schema": { "type": "string" }, "example": "2026-07-28" },
+          { "name": "Mcp-Method", "in": "header", "description": "The JSON-RPC method, repeated. Required for 2026-07-28.", "schema": { "type": "string" }, "example": "tools/call" },
+          { "name": "Mcp-Name", "in": "header", "description": "The tool name, repeated. Required for `tools/call` in 2026-07-28.", "schema": { "type": "string" }, "example": "get_gpu_price_index" }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": { "$ref": "#/components/schemas/JsonRpcRequest" },
+              "example": {
+                "jsonrpc": "2.0",
+                "id": 1,
+                "method": "tools/call",
+                "params": {
+                  "name": "get_gpu_price_index",
+                  "arguments": { "gpu_model": "B300" },
+                  "_meta": { "io.modelcontextprotocol/protocolVersion": "2026-07-28", "io.modelcontextprotocol/clientCapabilities": {} }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": { "description": "A JSON-RPC result. A tool that could not run returns a result with `isError: true` and a readable message.", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/JsonRpcResponse" } } } },
+          "202": { "description": "A notification was accepted. No body." },
+          "400": { "description": "Malformed message, a header that does not match the body, or an unsupported protocol version (error `-32022` lists the supported versions).", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/JsonRpcResponse" } } } },
+          "404": { "description": "Unknown method (error `-32601`).", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/JsonRpcResponse" } } } },
+          "429": { "description": "Too many requests from one address. Retry after a minute.", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/JsonRpcResponse" } } } }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "ObservationWindow": {
+        "type": "object",
+        "description": "When the underlying observations were collected.",
+        "required": ["oldest", "newest", "datedRows", "undatedRows"],
+        "properties": {
+          "oldest": { "type": ["string", "null"], "description": "Earliest observation, ISO 8601." },
+          "newest": { "type": ["string", "null"], "description": "Latest observation, ISO 8601." },
+          "datedRows": { "type": "integer", "minimum": 0 },
+          "undatedRows": { "type": "integer", "minimum": 0 }
+        }
+      },
+      "AvailabilityCount": {
+        "type": "object",
+        "required": ["key", "label", "count"],
+        "properties": {
+          "key": { "type": "string", "description": "`on_demand_live`, `on_demand_listed`, `reserved_capacity` or `mentioned_only`." },
+          "label": { "type": "string" },
+          "count": { "type": "integer", "minimum": 0, "description": "Source records of this kind." }
+        }
+      },
+      "GpuFamilyPrice": {
+        "type": "object",
+        "required": ["gpu_family", "average_price_per_gpu_hour", "median_price_per_gpu_hour", "min_price_per_gpu_hour", "max_price_per_gpu_hour", "supply_source_count", "price_source_count", "availability_mix", "regions", "observation_window", "history"],
+        "properties": {
+          "gpu_family": { "type": "string", "description": "For example `H100`, `B300` or `GB300`." },
+          "average_price_per_gpu_hour": { "type": ["number", "null"], "description": "Mean of provider averages, USD per GPU-hour." },
+          "median_price_per_gpu_hour": { "type": ["number", "null"], "description": "Median of provider averages, USD per GPU-hour. The headline figure." },
+          "min_price_per_gpu_hour": { "type": ["number", "null"], "description": "Lowest listed rate." },
+          "max_price_per_gpu_hour": { "type": ["number", "null"], "description": "Highest listed rate." },
+          "supply_source_count": { "type": "integer", "minimum": 0, "description": "Distinct providers observed." },
+          "price_source_count": { "type": "integer", "minimum": 0, "description": "Price observations behind the figures." },
+          "availability_mix": { "type": "array", "items": { "$ref": "#/components/schemas/AvailabilityCount" } },
+          "regions": { "type": "array", "items": { "type": "string" } },
+          "observation_window": { "$ref": "#/components/schemas/ObservationWindow" },
+          "deployment_models": { "type": "array", "items": { "type": "string" } },
+          "history": {
+            "type": "array",
+            "description": "Daily median, oldest first: `[date, usd_per_gpu_hour]`. Days without a snapshot are omitted. May be empty.",
+            "items": { "type": "array", "prefixItems": [{ "type": "string", "description": "UTC date, YYYY-MM-DD." }, { "type": "number" }], "minItems": 2, "maxItems": 2 }
+          }
+        }
+      },
+      "RegionSupply": {
+        "type": "object",
+        "required": ["id", "label", "gpus", "availability_mix", "supply_source_count", "source_record_count"],
+        "properties": {
+          "id": { "type": "string" },
+          "label": { "type": "string" },
+          "gpus": { "type": "array", "items": { "type": "string" }, "description": "GPU families listed in this region." },
+          "availability_mix": { "type": "array", "items": { "$ref": "#/components/schemas/AvailabilityCount" } },
+          "supply_source_count": { "type": "integer", "minimum": 0, "description": "Distinct providers with records explicitly located here." },
+          "source_record_count": { "type": "integer", "minimum": 0 },
+          "observation_window": { "$ref": "#/components/schemas/ObservationWindow" },
+          "live_or_listed_supply_sources": { "type": "integer", "minimum": 0 },
+          "reserved_supply_sources": { "type": "integer", "minimum": 0 },
+          "channel_summary": { "type": "string" }
+        }
+      },
+      "GpuPriceIndex": {
+        "type": "object",
+        "required": ["schema_version", "generated_at", "freshness_label", "disclosure", "gpu_market", "region_market"],
+        "properties": {
+          "schema_version": { "type": "string" },
+          "generated_at": { "type": "string", "description": "When this file was built, ISO 8601." },
+          "inventory_generated_at": { "type": "string" },
+          "pricing_generated_at": { "type": "string" },
+          "observation_window": { "$ref": "#/components/schemas/ObservationWindow" },
+          "freshness_label": { "type": "string", "description": "A sentence to show next to any figure you quote." },
+          "disclosure": { "type": "string", "description": "What the figures are and are not." },
+          "source_count_summary": { "type": "object", "description": "Counts of providers and price sources behind the build." },
+          "price_sanity_status": { "type": "string" },
+          "history_window": { "type": "object", "description": "The span and method of each family's `history`." },
+          "gpu_market": { "type": "array", "items": { "$ref": "#/components/schemas/GpuFamilyPrice" } },
+          "region_market": { "type": "array", "items": { "$ref": "#/components/schemas/RegionSupply" } }
+        }
+      },
+      "CapacitySource": {
+        "type": "object",
+        "required": ["id", "title", "url", "checked_at"],
+        "properties": {
+          "id": { "type": "string" },
+          "title": { "type": "string" },
+          "url": { "type": "string", "description": "The provider page that was read." },
+          "checked_at": { "type": "string", "description": "Date the page was reviewed, YYYY-MM-DD." },
+          "published_at": { "type": ["string", "null"] }
+        }
+      },
+      "CapacityRecord": {
+        "type": "object",
+        "required": ["id", "provider", "provider_role", "gpu_model", "platform", "regions", "term", "allocation_status", "checked_at", "review_due", "source_ids"],
+        "properties": {
+          "id": { "type": "string" },
+          "provider": { "type": "string" },
+          "provider_role": { "type": "string" },
+          "gpu_model": { "type": "string", "description": "For example `H100`, `B300` or `GB300`." },
+          "platform": { "type": "string" },
+          "platform_unit": { "type": "string", "description": "What one unit of the product is, for example an 8-GPU node." },
+          "published_scale": { "type": "string", "description": "Scale the provider documents. Not an available quantity." },
+          "location": { "type": "string" },
+          "regions": { "type": "array", "items": { "type": "string" } },
+          "fabric": { "type": "string" },
+          "term": { "type": "string" },
+          "delivery_window": { "type": "string" },
+          "evidence_type": { "type": "string" },
+          "allocation_status": { "type": "string", "description": "`not_verified` means no free allocation has been confirmed." },
+          "free_gpu_count": { "type": ["integer", "null"], "description": "Null unless a free quantity has been verified." },
+          "checked_at": { "type": "string", "description": "Date this record's sources were reviewed, YYYY-MM-DD." },
+          "review_due": { "type": "string", "description": "Date this record should be reviewed again. Treat a record past this date as stale." },
+          "source_published_at": { "type": ["string", "null"] },
+          "notes": { "type": "string" },
+          "source_ids": { "type": "array", "items": { "type": "string" }, "description": "Keys into the top-level `sources`." }
+        }
+      },
+      "ReservedCapacityIndex": {
+        "type": "object",
+        "required": ["schema_version", "edition", "title", "description", "checked_at", "review_due", "coverage", "allocation_policy", "sources", "records"],
+        "properties": {
+          "schema_version": { "type": "string" },
+          "edition": { "type": "string", "description": "Edition date, YYYY-MM-DD." },
+          "title": { "type": "string" },
+          "description": { "type": "string" },
+          "review_owner": { "type": "string" },
+          "checked_at": { "type": "string", "description": "Earliest record review date in this edition." },
+          "review_due": { "type": "string", "description": "Earliest record review deadline in this edition." },
+          "coverage": { "type": "string" },
+          "allocation_policy": { "type": "string", "description": "How to read the records. Quantities are never additive." },
+          "sources": { "type": "array", "items": { "$ref": "#/components/schemas/CapacitySource" } },
+          "records": { "type": "array", "items": { "$ref": "#/components/schemas/CapacityRecord" } },
+          "review_date_range": { "type": "object", "properties": { "start": { "type": "string" }, "end": { "type": "string" } } },
+          "date_semantics": { "type": "object", "description": "Plain-language meaning of each date field." }
+        }
+      },
+      "OnDemandListing": {
+        "type": "object",
+        "required": ["id", "gpu", "gpuCount", "priceCentsHr", "available"],
+        "properties": {
+          "id": { "type": "string", "description": "Opaque listing id." },
+          "gpu": { "type": "string", "description": "GPU model, for example `H100` or `RTX 5090`." },
+          "gpuCount": { "type": "integer", "minimum": 1, "description": "GPUs in the instance." },
+          "vramGb": { "type": ["integer", "number", "null"], "description": "Memory per GPU, GB." },
+          "vcpus": { "type": ["integer", "number", "null"] },
+          "memoryGb": { "type": ["integer", "number", "null"], "description": "System memory, GB." },
+          "storageGb": { "type": ["integer", "number", "null"] },
+          "interconnect": { "type": ["string", "null"] },
+          "kind": { "type": "string", "description": "`vm` or `container`." },
+          "region": { "type": "string", "description": "Region code." },
+          "regionLabel": { "type": "string", "description": "Region name for display." },
+          "priceCentsHr": { "type": "integer", "minimum": 0, "description": "US cents per hour for the whole instance." },
+          "tier": { "type": ["integer", "null"] },
+          "etaSeconds": { "type": ["integer", "number", "null"], "description": "Typical time to boot, when known." },
+          "templates": { "type": "array", "items": { "type": "string" }, "description": "Images the instance can start from." },
+          "available": { "type": "boolean" }
+        }
+      },
+      "OnDemandCatalog": {
+        "type": "object",
+        "required": ["listings", "refreshedAt"],
+        "properties": {
+          "listings": { "type": "array", "items": { "$ref": "#/components/schemas/OnDemandListing" } },
+          "refreshedAt": { "type": ["string", "null"], "description": "When the catalog was last refreshed, ISO 8601." }
+        }
+      },
+      "JsonRpcRequest": {
+        "type": "object",
+        "required": ["jsonrpc", "method"],
+        "properties": {
+          "jsonrpc": { "const": "2.0" },
+          "id": { "type": ["string", "integer"], "description": "Omit for a notification." },
+          "method": { "type": "string", "description": "`server/discover`, `tools/list`, `tools/call`, or `initialize` for older clients." },
+          "params": { "type": "object" }
+        }
+      },
+      "JsonRpcResponse": {
+        "type": "object",
+        "required": ["jsonrpc"],
+        "properties": {
+          "jsonrpc": { "const": "2.0" },
+          "id": { "type": ["string", "integer", "null"] },
+          "result": { "type": "object" },
+          "error": {
+            "type": "object",
+            "required": ["code", "message"],
+            "properties": { "code": { "type": "integer" }, "message": { "type": "string" }, "data": {} }
+          }
+        }
+      }
+    }
+  }
+}

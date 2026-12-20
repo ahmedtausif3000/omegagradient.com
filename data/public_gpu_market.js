@@ -1,6 +1,6 @@
 window.OMEGA_GPU_MARKET = {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-20T17:02:42.634Z",
+  "generated_at": "2026-12-20T17:19:09.331Z",
   "inventory_generated_at": "2026-12-20T17:02:11.558Z",
   "pricing_generated_at": "2026-12-20T17:02:42.159Z",
   "observation_window": {

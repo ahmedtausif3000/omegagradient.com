@@ -7,7 +7,7 @@ Interpretation: all prices are USD per GPU-hour unless marked as instance prices
 ----------------------------------------------------------------------
 # Reserved GPU Clusters | Omega Gradient
 URL: https://omegagradient.com/clusters/
-Published: n/a · Last modified: 2026-11-17
+Published: n/a · Last modified: 2026-12-20
 
 Home / Reserved GPU clusters
 
@@ -359,27 +359,27 @@ Showing 11 of 11 documented routes.
 Public reserved GPU sourcing routes with source reviews from 2026-11-12; each row gives its actual date. Free allocation is not verified for any route.
 | Route | Location & terms | System & published scale | Evidence | Next step |
 
-| H100 Lambda HGX H100 SXM lambda-h100-1cc ↗ | Selected in reservation console; locations not enumerated on cited page 2 weeks–1 year; longer terms by sales Buyer-specific start date requires confirmation | GPU cluster 16–512 GPUs in technical documentation Quantum-2 InfiniBand; 400 Gb/s links | Public documentation Free allocation not verified Source checked 2026-11-12 Review due 2026-12-12 Within review window Sources & qualification notes Marketing describes larger configurations; pilot uses the technical-documentation range. Reservation approval and start date are separate checks. Lambda 1-Click Clusters · Lambda cluster reservation documentation | Scope a H100 brief Omega Gradient can help compare requirements. Listing does not imply a supplier partnership. |
+| H100 Lambda HGX H100 SXM lambda-h100-1cc ↗ | Selected in reservation console; locations not enumerated on cited page 2 weeks–1 year; longer terms by sales Buyer-specific start date requires confirmation | GPU cluster 16–512 GPUs in technical documentation Quantum-2 InfiniBand; 400 Gb/s links | Public documentation Free allocation not verified Source checked 2026-11-12 Review due 2026-12-12 Review overdue Sources & qualification notes Marketing describes larger configurations; pilot uses the technical-documentation range. Reservation approval and start date are separate checks. Lambda 1-Click Clusters · Lambda cluster reservation documentation | Scope a H100 brief Omega Gradient can help compare requirements. Listing does not imply a supplier partnership. |
 
-| B200 Lambda HGX B200 SXM lambda-b200-1cc ↗ | Selected in reservation console; locations not enumerated on cited page 2 weeks–1 year; longer terms by sales Buyer-specific start date requires confirmation | GPU cluster 16–512 GPUs in technical documentation Quantum-2 InfiniBand; 400 Gb/s links | Public documentation Free allocation not verified Source checked 2026-11-12 Review due 2026-12-12 Within review window Sources & qualification notes Marketing describes larger configurations; pilot uses the technical-documentation range. Reservation approval and start date are separate checks. Lambda 1-Click Clusters · Lambda cluster reservation documentation | Scope a B200 brief Omega Gradient can help compare requirements. Listing does not imply a supplier partnership. |
+| B200 Lambda HGX B200 SXM lambda-b200-1cc ↗ | Selected in reservation console; locations not enumerated on cited page 2 weeks–1 year; longer terms by sales Buyer-specific start date requires confirmation | GPU cluster 16–512 GPUs in technical documentation Quantum-2 InfiniBand; 400 Gb/s links | Public documentation Free allocation not verified Source checked 2026-11-12 Review due 2026-12-12 Review overdue Sources & qualification notes Marketing describes larger configurations; pilot uses the technical-documentation range. Reservation approval and start date are separate checks. Lambda 1-Click Clusters · Lambda cluster reservation documentation | Scope a B200 brief Omega Gradient can help compare requirements. Listing does not imply a supplier partnership. |
 
-| H100 Nebius H100 NVLink nebius-h100-reserved ↗ | Public-region platform matrix: Finland (eu-north1) Quantity and period agreed with Nebius manager Buyer-specific start date requires confirmation | 8-GPU VM Cluster size not specified InfiniBand; 400 Gb/s per GPU NIC, 3.2 Tb/s per 8-GPU node | Public documentation Free allocation not verified Source checked 2026-11-12 Review due 2026-12-12 Within review window Sources & qualification notes Regions describe supported platforms, not free capacity. An assigned capacity block and compatible fabric must be confirmed. Nebius GPU cluster and fabric documentation · Nebius region and GPU platform matrix · Nebius capacity reservations | Scope a H100 brief Omega Gradient can help compare requirements. Listing does not imply a supplier partnership. |
+| H100 Nebius H100 NVLink nebius-h100-reserved ↗ | Public-region platform matrix: Finland (eu-north1) Quantity and period agreed with Nebius manager Buyer-specific start date requires confirmation | 8-GPU VM Cluster size not specified InfiniBand; 400 Gb/s per GPU NIC, 3.2 Tb/s per 8-GPU node | Public documentation Free allocation not verified Source checked 2026-11-12 Review due 2026-12-12 Review overdue Sources & qualification notes Regions describe supported platforms, not free capacity. An assigned capacity block and compatible fabric must be confirmed. Nebius GPU cluster and fabric documentation · Nebius region and GPU platform matrix · Nebius capacity reservations | Scope a H100 brief Omega Gradient can help compare requirements. Listing does not imply a supplier partnership. |
 
-| H200 Nebius H200 NVLink nebius-h200-reserved ↗ | Public-region platform matrix: Finland, France and US (eu-north1, eu-west1, us-central1) Quantity and period agreed with Nebius manager Buyer-specific start date requires confirmation | 8-GPU VM Cluster size not specified InfiniBand; 400 Gb/s per GPU NIC, 3.2 Tb/s per 8-GPU node | Public documentation Free allocation not verified Source checked 2026-11-12 Review due 2026-12-12 Within review window Sources & qualification notes Regions describe supported platforms, not free capacity. An assigned capacity block and compatible fabric must be confirmed. Nebius GPU cluster and fabric documentation · Nebius region and GPU platform matrix · Nebius capacity reservations | Scope a H200 brief Omega Gradient can help compare requirements. Listing does not imply a supplier partnership. |
+| H200 Nebius H200 NVLink nebius-h200-reserved ↗ | Public-region platform matrix: Finland, France and US (eu-north1, eu-west1, us-central1) Quantity and period agreed with Nebius manager Buyer-specific start date requires confirmation | 8-GPU VM Cluster size not specified InfiniBand; 400 Gb/s per GPU NIC, 3.2 Tb/s per 8-GPU node | Public documentation Free allocation not verified Source checked 2026-11-12 Review due 2026-12-12 Review overdue Sources & qualification notes Regions describe supported platforms, not free capacity. An assigned capacity block and compatible fabric must be confirmed. Nebius GPU cluster and fabric documentation · Nebius region and GPU platform matrix · Nebius capacity reservations | Scope a H200 brief Omega Gradient can help compare requirements. Listing does not imply a supplier partnership. |
 
-| B200 Nebius B200 NVLink nebius-b200-reserved ↗ | Public-region platform matrix: Israel and US (me-west1, us-central1) Quantity and period agreed with Nebius manager Buyer-specific start date requires confirmation | 8-GPU VM Cluster size not specified InfiniBand; 400 Gb/s per GPU NIC, 3.2 Tb/s per 8-GPU node | Public documentation Free allocation not verified Source checked 2026-11-12 Review due 2026-12-12 Within review window Sources & qualification notes Regions describe supported platforms, not free capacity. An assigned capacity block and compatible fabric must be confirmed. Nebius GPU cluster and fabric documentation · Nebius region and GPU platform matrix · Nebius capacity reservations | Scope a B200 brief Omega Gradient can help compare requirements. Listing does not imply a supplier partnership. |
+| B200 Nebius B200 NVLink nebius-b200-reserved ↗ | Public-region platform matrix: Israel and US (me-west1, us-central1) Quantity and period agreed with Nebius manager Buyer-specific start date requires confirmation | 8-GPU VM Cluster size not specified InfiniBand; 400 Gb/s per GPU NIC, 3.2 Tb/s per 8-GPU node | Public documentation Free allocation not verified Source checked 2026-11-12 Review due 2026-12-12 Review overdue Sources & qualification notes Regions describe supported platforms, not free capacity. An assigned capacity block and compatible fabric must be confirmed. Nebius GPU cluster and fabric documentation · Nebius region and GPU platform matrix · Nebius capacity reservations | Scope a B200 brief Omega Gradient can help compare requirements. Listing does not imply a supplier partnership. |
 
-| H100 Crusoe h100-80gb-sxm-ib.8x crusoe-h100-reserved ↗ | us-east1-a, us-southcentral1-a, eu-iceland1-a Sales-negotiated reserved-instance agreement Buyer-specific start date requires confirmation | 8-GPU instance Cluster size not specified InfiniBand; 3.2 Tb/s per instance | Public documentation Free allocation not verified Source checked 2026-11-12 Review due 2026-12-12 Within review window Sources & qualification notes Instance and zone support is public. Contiguous allocation, fabric isolation and contract scope require a specific reservation. Crusoe GPU instance specifications and zones · Crusoe reservations overview | Scope a H100 brief Omega Gradient can help compare requirements. Listing does not imply a supplier partnership. |
+| H100 Crusoe h100-80gb-sxm-ib.8x crusoe-h100-reserved ↗ | us-east1-a, us-southcentral1-a, eu-iceland1-a Sales-negotiated reserved-instance agreement Buyer-specific start date requires confirmation | 8-GPU instance Cluster size not specified InfiniBand; 3.2 Tb/s per instance | Public documentation Free allocation not verified Source checked 2026-11-12 Review due 2026-12-12 Review overdue Sources & qualification notes Instance and zone support is public. Contiguous allocation, fabric isolation and contract scope require a specific reservation. Crusoe GPU instance specifications and zones · Crusoe reservations overview | Scope a H100 brief Omega Gradient can help compare requirements. Listing does not imply a supplier partnership. |
 
-| H200 Crusoe h200-141gb-sxm-ib.8x crusoe-h200-reserved ↗ | eu-iceland1-a Sales-negotiated reserved-instance agreement Buyer-specific start date requires confirmation | 8-GPU instance Cluster size not specified InfiniBand; 3.2 Tb/s per instance | Public documentation Free allocation not verified Source checked 2026-11-12 Review due 2026-12-12 Within review window Sources & qualification notes Instance and zone support is public. Contiguous allocation, fabric isolation and contract scope require a specific reservation. Crusoe GPU instance specifications and zones · Crusoe reservations overview | Scope a H200 brief Omega Gradient can help compare requirements. Listing does not imply a supplier partnership. |
+| H200 Crusoe h200-141gb-sxm-ib.8x crusoe-h200-reserved ↗ | eu-iceland1-a Sales-negotiated reserved-instance agreement Buyer-specific start date requires confirmation | 8-GPU instance Cluster size not specified InfiniBand; 3.2 Tb/s per instance | Public documentation Free allocation not verified Source checked 2026-11-12 Review due 2026-12-12 Review overdue Sources & qualification notes Instance and zone support is public. Contiguous allocation, fabric isolation and contract scope require a specific reservation. Crusoe GPU instance specifications and zones · Crusoe reservations overview | Scope a H200 brief Omega Gradient can help compare requirements. Listing does not imply a supplier partnership. |
 
-| B200 Crusoe b200-180gb-sxm-ib-8x crusoe-b200-reserved ↗ | eu-iceland1-a, eu-norway1-a, us-west1-a Sales-negotiated reserved-instance agreement Buyer-specific start date requires confirmation | 8-GPU instance Cluster size not specified InfiniBand; 3.2 Tb/s per instance | Public documentation Free allocation not verified Source checked 2026-11-12 Review due 2026-12-12 Within review window Sources & qualification notes Instance and zone support is public. Contiguous allocation, fabric isolation and contract scope require a specific reservation. Crusoe GPU instance specifications and zones · Crusoe reservations overview | Scope a B200 brief Omega Gradient can help compare requirements. Listing does not imply a supplier partnership. |
+| B200 Crusoe b200-180gb-sxm-ib-8x crusoe-b200-reserved ↗ | eu-iceland1-a, eu-norway1-a, us-west1-a Sales-negotiated reserved-instance agreement Buyer-specific start date requires confirmation | 8-GPU instance Cluster size not specified InfiniBand; 3.2 Tb/s per instance | Public documentation Free allocation not verified Source checked 2026-11-12 Review due 2026-12-12 Review overdue Sources & qualification notes Instance and zone support is public. Contiguous allocation, fabric isolation and contract scope require a specific reservation. Crusoe GPU instance specifications and zones · Crusoe reservations overview | Scope a B200 brief Omega Gradient can help compare requirements. Listing does not imply a supplier partnership. |
 
-| B300 Crusoe b300-288gb-sxm-ib.8x crusoe-b300-reserved ↗ | eu-iceland1-a Sales-negotiated reserved-instance agreement Buyer-specific start date requires confirmation | 8-GPU instance Cluster size not specified InfiniBand; 6.4 Tb/s per instance | Public documentation Free allocation not verified Source checked 2026-11-12 Review due 2026-12-12 Within review window Sources & qualification notes Instance and zone support is public. Contiguous allocation, fabric isolation and contract scope require a specific reservation. Crusoe GPU instance specifications and zones · Crusoe reservations overview | Scope a B300 brief Omega Gradient can help compare requirements. Listing does not imply a supplier partnership. |
+| B300 Crusoe b300-288gb-sxm-ib.8x crusoe-b300-reserved ↗ | eu-iceland1-a Sales-negotiated reserved-instance agreement Buyer-specific start date requires confirmation | 8-GPU instance Cluster size not specified InfiniBand; 6.4 Tb/s per instance | Public documentation Free allocation not verified Source checked 2026-11-12 Review due 2026-12-12 Review overdue Sources & qualification notes Instance and zone support is public. Contiguous allocation, fabric isolation and contract scope require a specific reservation. Crusoe GPU instance specifications and zones · Crusoe reservations overview | Scope a B300 brief Omega Gradient can help compare requirements. Listing does not imply a supplier partnership. |
 
-| GB300 CoreWeave GB300 NVL72 coreweave-gb300-reservation ↗ | North America and Europe in catalog; exact site not specified Reservation; Flex Reservations described generally as preview. GB300 eligibility, commercial terms and delivery require confirmation. Buyer-specific start date requires confirmation | 4-GPU catalog instance Full-rack or cluster allocation not specified NVL72 platform; scale-out fabric not specified in cited catalog | Public documentation Free allocation not verified Source checked 2026-11-12 Review due 2026-12-12 Within review window Sources & qualification notes The catalog lists a 4-GPU instance on an NVL72 platform. Do not read this as a freely available 72-GPU rack or a confirmed reserved offer. CoreWeave GPU catalog and regions · CoreWeave reservations and Flex preview explainer | Scope a GB300 brief Omega Gradient can help compare requirements. Listing does not imply a supplier partnership. |
+| GB300 CoreWeave GB300 NVL72 coreweave-gb300-reservation ↗ | North America and Europe in catalog; exact site not specified Reservation; Flex Reservations described generally as preview. GB300 eligibility, commercial terms and delivery require confirmation. Buyer-specific start date requires confirmation | 4-GPU catalog instance Full-rack or cluster allocation not specified NVL72 platform; scale-out fabric not specified in cited catalog | Public documentation Free allocation not verified Source checked 2026-11-12 Review due 2026-12-12 Review overdue Sources & qualification notes The catalog lists a 4-GPU instance on an NVL72 platform. Do not read this as a freely available 72-GPU rack or a confirmed reserved offer. CoreWeave GPU catalog and regions · CoreWeave reservations and Flex preview explainer | Scope a GB300 brief Omega Gradient can help compare requirements. Listing does not imply a supplier partnership. |
 
-| H100 Voltage Park NVIDIA HGX H100 voltage-park-h100-dedicated ↗ | Not specified in cited product documentation 12+ month Dedicated Reserve contract Buyer-specific start date requires confirmation | Bare-metal platform; node count not stated Cluster size not specified Not specified in cited product documentation | Public documentation Free allocation not verified Source checked 2026-11-12 Review due 2026-12-12 Within review window Sources & qualification notes This documentation is hosted in the Lightning AI help center. Confirm current contracting entity, site, fabric and allocation. Voltage Park Dedicated Reserve documentation | Scope a H100 brief Omega Gradient can help compare requirements. Listing does not imply a supplier partnership. |
+| H100 Voltage Park NVIDIA HGX H100 voltage-park-h100-dedicated ↗ | Not specified in cited product documentation 12+ month Dedicated Reserve contract Buyer-specific start date requires confirmation | Bare-metal platform; node count not stated Cluster size not specified Not specified in cited product documentation | Public documentation Free allocation not verified Source checked 2026-11-12 Review due 2026-12-12 Review overdue Sources & qualification notes This documentation is hosted in the Lightning AI help center. Confirm current contracting entity, site, fabric and allocation. Voltage Park Dedicated Reserve documentation | Scope a H100 brief Omega Gradient can help compare requirements. Listing does not imply a supplier partnership. |
 
 No matching routes in this pilot. Broaden the filters or send your requirements ; absence here does not establish market unavailability.
 
@@ -1354,6 +1354,118 @@ Send the GPU platform, count, region, start window, term, workload, and any quot
 Start a reserved cluster brief
 
 ----------------------------------------------------------------------
+# Developers and AI Agents: MCP Server and Data API | Omega Gradient
+URL: https://omegagradient.com/developers/
+Published: 2026-12-20 · Last modified: 2026-12-20
+
+Home / Developers and AI agents
+
+Developers · AI agents
+
+# Use Omega Gradient from an agent or a script.
+
+Our GPU market data is free to read without an account or a key. An AI assistant can use it as tools through MCP. Anything that speaks HTTP can read the same JSON. When someone is ready for a real quote, the assistant hands them a link to our request form with the requirement already filled in.
+
+Published December 20, 2026 MCP 2026-07-28 OpenAPI 3.1 No key required
+
+## Connect an AI assistant
+
+Omega Gradient runs a Model Context Protocol server. Add it to any assistant that supports remote MCP servers and it can look up reserved capacity routes and GPU prices, compare two quotes, and prepare a quote request for you.
+
+https://omegagradient.com/mcp
+The transport is Streamable HTTP and there is no sign-in. Every tool is read-only.
+
+- Claude: Settings, then Connectors, then add a custom connector and paste the URL.
+
+- Claude Code: claude mcp add --transport http omega-gradient https://omegagradient.com/mcp
+
+- Other clients: add a remote MCP server with the URL above. Most accept an entry like this one:
+
+{
+"mcpServers": {
+"omega-gradient": { "url": "https://omegagradient.com/mcp" }
+}
+}
+The server is stateless. It speaks protocol version 2026-07-28, and it also answers the initialize handshake of 2025-03-26, 2025-06-18 and 2025-11-25, so older clients work unchanged. A machine-readable description of the server is at https://omegagradient.com/mcp/server-card .
+
+## Tools
+
+| Tool | What it returns |
+
+| get_reserved_capacity_routes | Publicly documented ways to reserve a GPU cluster, by provider and platform: hardware, published scale, regions, network fabric, term and the provider pages behind each record. Filter by GPU model or region. |
+
+| get_gpu_price_index | Public list prices in USD per GPU-hour by GPU family: median, minimum, maximum, number of providers and the 90-day change in the median. |
+
+| compare_reserved_quotes | Two quotes you already have, side by side: full-term commitment, effective rate per GPU-hour including fees, cash due at signing, and where the two are not like for like. Costs you leave out are reported as unknown, never as zero. The same arithmetic as the quote comparator . |
+
+| search_on_demand_listings | GPU instances listed on the on-demand marketplace right now, cheapest per GPU-hour first. |
+
+| create_quote_brief | A link to our request form with a reserved-cluster requirement filled in. The tool sends nothing. See quote request links . |
+
+Questions an assistant can now answer with our data: “Where can I reserve B300 capacity in Europe?”, “What does an H100 cost per hour on the public market, and which way is it moving?”, “Which of these two three-year quotes commits me to less?”, “Put together a request for 128 B300s in the US from Q2.”
+
+## Read the data over HTTP
+
+The same data is plain JSON. The full description, with every field, is in /openapi.json (OpenAPI 3.1).
+
+| Request | What it is | Updated |
+
+| GET /data/public_reserved_capacity.json | Reserved GPU capacity index: one record per provider and GPU platform, with sources and review dates. | On a dated review cycle |
+
+| GET /data/public_gpu_market.json | GPU price index by family and a per-region supply summary, with up to 90 days of daily medians. | Daily |
+
+| GET /api/market/catalog | On-demand listings available now. Prices are US cents per hour for the whole instance. Call it from a server, not from a browser on another site. | Every few minutes |
+
+curl -s https://omegagradient.com/data/public_gpu_market.json
+
+curl -s https://omegagradient.com/data/public_reserved_capacity.json
+The two files under /data/ allow cross-origin requests and are published under CC BY 4.0 : use them freely and credit Omega Gradient with a link to this site. Text summaries for language models are at /llms.txt and /llms-full.txt .
+
+## Quote request links
+
+A reserved cluster is quoted per deal, so the last step is always a person talking to us. An agent can still do the preparation. Build a link to the request form with the requirement in the query string and give it to the person who will buy. They see the form filled in, check it, add their name, company and business email, and send it. Nothing reaches us until they do.
+
+https://omegagradient.com/clusters/?gpu_model=B300&gpu_count=128&term_months=36&region=US+East&start=Q2+2027&workload=pretraining&utm_source=agent&utm_medium=api#request
+
+| Parameter | Value |
+
+| gpu_model | H100 , H200 , B200 , B300 , GB200 NVL72 or GB300 NVL72 |
+
+| gpu_count | Number of GPUs, or a range such as 64-128 |
+
+| term_months | Committed term in months, 0 to 120 |
+
+| region | Preferred region, free text |
+
+| start | Target start date or window, free text |
+
+| workload | pretraining , finetuning , inference , hpc or mixed |
+
+| notes | Anything else: interconnect, storage, security, budget, quotes already in hand. Up to 1,200 characters. |
+
+| utm_source , utm_medium | Set utm_source=agent so we can tell agent-built requests apart. Letters, digits and hyphens only. |
+
+Leave contact details out of the link. No names, email addresses or phone numbers: the form asks the person for those, and text in the link that looks like contact details is ignored. Through MCP, create_quote_brief builds this link for you and refuses contact details outright.
+
+## How to read the numbers
+
+- Everything is a dated observation. Each response says when it was collected or reviewed. Quote that date with any figure.
+
+- The price index is list prices. It is the median of what providers publish, per GPU-hour. Reserved contracts are negotiated per deal and usually differ.
+
+- A capacity record is a route, not a stock count. It says a provider documents a way to reserve that platform. It does not say capacity is free today. Records carry allocation_status and a review_due date; treat a record past that date as stale.
+
+- Quantities do not add up. Published scale from different providers cannot be summed into a market total.
+
+- On-demand listings move. Confirm a price on the marketplace page before relying on it.
+
+## Limits and contact
+
+There is no key and no sign-up. The MCP server allows about 120 requests a minute from one address and returns HTTP 429 beyond that. The JSON files are static, so fetch them as often as you need, though the price index only changes once a day. The MCP server logs which tool was called and the name the client reports, to see what is useful. It does not log tool arguments.
+
+Found something wrong, or want a field we do not publish? Write to hello@omegagradient.com . For capacity itself, use the request form .
+
+----------------------------------------------------------------------
 # Reserved GPU Market Report — Q3 2026 | Omega Gradient
 URL: https://omegagradient.com/research/reserved-gpu-market-report-2026-q3.html
 Published: 2026-08-21 · Last modified: 2026-08-21
@@ -1553,13 +1665,13 @@ Omega Gradient · Market Data
 
 # Cloud GPU Price Index (2026): sampled public rates
 
-Normalized USD per GPU-hour pricing across 15 GPU families, computed from 300 evidence-verified public rate rows spanning a registry of 224 monitored providers . Flagship sample: H100 has a min included rate of $1.68 to a max of $5.49 per GPU-hour, median provider average $2.60 across 7 providers. 200 listings were listed in the dated catalog sample, from $0.06/GPU-hr.
+Normalized USD per GPU-hour pricing across 15 GPU families, computed from 300 evidence-verified public rate rows spanning a registry of 224 monitored providers . Flagship sample: H100 has a min included rate of $1.68 to a max of $5.49 per GPU-hour, median provider average $2.60 across 7 providers. 194 listings were listed in the dated catalog sample, from $0.06/GPU-hr.
 
 Report assembled 2026-12-20T17:02:42.159Z
 
 Source observations: 2026-11-02T00:00:00.000Z to 2026-12-20T17:02:11.558Z. Report assembled 2026-12-20T17:02:42.159Z; assembly does not refresh source evidence.
 
-Catalog snapshot 2026-12-20T17:00:36.505Z
+Catalog snapshot 2026-12-20T17:10:36.506Z
 
 Dated catalog sample. Availability and prices may have changed. Check the current marketplace before relying on a listing.
 
@@ -1583,7 +1695,7 @@ Verified price rows
 
 Snapshot listings
 
-200
+194
 
 sampled from $0.06/GPU-hr
 
@@ -1595,23 +1707,23 @@ sampled from $0.06/GPU-hr
 
 | A4000 | $0.76 | $0.76 | $0.76 | $547 | 1 | 1 | 6 |
 
-| A6000 | $0.70 | $0.72 | $0.75 | $522 | 2 | 2 | 7 |
+| A6000 | $0.70 | $0.72 | $0.75 | $522 | 2 | 2 | 8 |
 
 | B200 | $6.81 | $7.68 | $9.07 | $5531 | 1 | 23 | 8 |
 
-| B300 | $5.89 | $9.50 | $17.80 | $6840 | 11 | 20 | 6 |
+| B300 | $5.89 | $9.50 | $17.80 | $6840 | 11 | 20 | 9 |
 
 | GB200 | $9.38 | $9.38 | $9.39 | $6754 | 1 | 3 | 3 |
 
 | GB300 | $15.93 | $16.96 | $18.00 | $12215 | 2 | 2 | 0 |
 
-| H100 | $1.68 | $2.60 | $5.49 | $1872 | 7 | 28 | 15 |
+| H100 | $1.68 | $2.60 | $5.49 | $1872 | 7 | 28 | 13 |
 
-| H200 | $2.60 | $2.99 | $5.26 | $2153 | 3 | 61 | 26 |
+| H200 | $2.60 | $2.99 | $5.26 | $2153 | 3 | 61 | 25 |
 
 | L40 | $0.70 | $0.70 | $0.70 | $504 | 1 | 1 | 7 |
 
-| L40S | $0.60 | $0.89 | $3.51 | $641 | 5 | 22 | 14 |
+| L40S | $0.60 | $0.89 | $3.51 | $641 | 5 | 22 | 12 |
 
 | RTX 4090 | $0.40 | $0.43 | $0.54 | $310 | 2 | 6 | 1 |
 
@@ -1622,6 +1734,8 @@ sampled from $0.06/GPU-hr
 | T4 | $0.81 | $0.81 | $0.81 | $583 | 1 | 1 | 0 |
 
 Min and max are the lowest and highest individual included rates. The median is the median of provider averages per GPU family. Median $/mo is the monthly cost math for one GPU running a full 720-hour month at the median rate (multiply by GPU count for multi-GPU nodes). Catalog counts are anonymous listings observed in the snapshot; confirm current availability on /compute.html . Snapshot 2026-12-20.
+
+The same figures are published as JSON ( public_gpu_market.json ) and as tools for AI assistants. See Developers and AI agents .
 
 ## Methodology
 
@@ -1658,7 +1772,7 @@ Collection is scheduled daily, but publication and individual source observation
 
 ### What was the cheapest GPU in this catalog snapshot?
 
-In the 2026-12-20 catalog snapshot, the lowest-priced listing is a GTX 1080 at $0.06/GPU-hour, out of 200 sampled listings.
+In the 2026-12-20 catalog snapshot, the lowest-priced listing is a GTX 1070 TI at $0.06/GPU-hour, out of 194 sampled listings.
 
 ### How are GPU prices normalized?
 
@@ -1673,13 +1787,13 @@ Cloud GPU Price Index · H100
 
 # H100 Cloud Pricing 2026: $1.68–$5.49/hr Across 7 Providers
 
-The sampled NVIDIA H100 rates have a minimum included rate of $1.68 , a median provider-average rate of $2.60 , and a maximum included rate of $5.49 per GPU-hour across 7 cloud providers with verified public rates (28 price rows, report assembled 2026-12-20). 15 H100 listings observed in the catalog from $1.92/GPU-hr, updated 2026-12-20.
+The sampled NVIDIA H100 rates have a minimum included rate of $1.68 , a median provider-average rate of $2.60 , and a maximum included rate of $5.49 per GPU-hour across 7 cloud providers with verified public rates (28 price rows, report assembled 2026-12-20). 13 H100 listings observed in the catalog from $1.92/GPU-hr, updated 2026-12-20.
 
 Report assembled 2026-12-20T17:02:42.159Z
 
 Source observations: 2026-12-20T17:02:11.558Z. Report assembled 2026-12-20T17:02:42.159Z; assembly does not refresh source evidence.
 
-Catalog snapshot 2026-12-20T17:00:36.505Z
+Catalog snapshot 2026-12-20T17:10:36.506Z
 
 Dated catalog sample. Availability and prices may have changed. Check the current marketplace before relying on a listing.
 
@@ -1703,7 +1817,7 @@ per GPU-hour
 
 Snapshot listings
 
-15
+13
 
 from $1.92/GPU-hr
 
@@ -1731,23 +1845,23 @@ Public list prices reflect the source observation dates above; full report at /g
 
 ## Marketplace catalog snapshot
 
-15 H100 listings observed in the catalog from $1.92/GPU-hr, updated 2026-12-20. Marketplace listings are provider-anonymous by design.
+13 H100 listings observed in the catalog from $1.92/GPU-hr, updated 2026-12-20. Marketplace listings are provider-anonymous by design.
 
 | GPU | Count | vRAM | Region | $/GPU/hr | Instance $/hr | |
 
 | H100 | 2× | 80 GB | US · West | $1.92 | $3.84 | Check availability |
 
-| H100 | 1× | 80 GB | US · West | $1.99 | $1.99 | Check availability |
+| H100 | 1× | 94 GB | US · East | $2.30 | $2.30 | Check availability |
 
 | H100 | 1× | 80 GB | India | $2.40 | $2.40 | Check availability |
 
 | H100 | 2× | 80 GB | US · Central | $2.80 | $5.60 | Check availability |
 
-| H100 | 1× | 80 GB | Global · flexible | $2.88 | $2.88 | Check availability |
-
 | H100 | 4× | 80 GB | Global · flexible | $2.94 | $11.76 | Check availability |
 
 | H100 | 2× | 80 GB | Global · flexible | $2.94 | $5.89 | Check availability |
+
+| H100 | 1× | 80 GB | Global · flexible | $2.96 | $2.96 | Check availability |
 
 | H100 | 1× | 80 GB | US · Central | $3.45 | $3.45 | Check availability |
 
@@ -1760,10 +1874,6 @@ Public list prices reflect the source observation dates above; full report at /g
 | H100 | 2× | 80 GB | Asia · Southeast | $3.77 | $7.53 | Check availability |
 
 | H100 | 1× | 80 GB | Asia · Southeast | $3.79 | $3.79 | Check availability |
-
-| H100 | 4× | 80 GB | US · Central | $4.50 | $18.00 | Check availability |
-
-| H100 | 1× | 80 GB | US · East | $4.80 | $4.80 | Check availability |
 
 Snapshot 2026-12-20; current view on /compute.html .
 
@@ -1794,7 +1904,7 @@ Public on-demand rates tracked by Omega Gradient range from $1.68 to $5.49 per G
 
 ### Was a H100 listed in the catalog snapshot?
 
-15 H100 listings observed in the catalog from $1.92/GPU-hr, updated 2026-12-20. Check current availability at omegagradient.com/compute.html.
+13 H100 listings observed in the catalog from $1.92/GPU-hr, updated 2026-12-20. Check current availability at omegagradient.com/compute.html.
 
 ### What does a H100 cost per month?
 
@@ -1813,13 +1923,13 @@ Cloud GPU Price Index · H200
 
 # H200 Cloud Pricing 2026: $2.60–$5.26/hr Across 3 Providers
 
-The sampled NVIDIA H200 rates have a minimum included rate of $2.60 , a median provider-average rate of $2.99 , and a maximum included rate of $5.26 per GPU-hour across 3 cloud providers with verified public rates (61 price rows, report assembled 2026-12-20). 26 H200 listings observed in the catalog from $3.68/GPU-hr, updated 2026-12-20.
+The sampled NVIDIA H200 rates have a minimum included rate of $2.60 , a median provider-average rate of $2.99 , and a maximum included rate of $5.26 per GPU-hour across 3 cloud providers with verified public rates (61 price rows, report assembled 2026-12-20). 25 H200 listings observed in the catalog from $3.72/GPU-hr, updated 2026-12-20.
 
 Report assembled 2026-12-20T17:02:42.159Z
 
 Source observations: 2026-12-20T17:02:11.558Z. Report assembled 2026-12-20T17:02:42.159Z; assembly does not refresh source evidence.
 
-Catalog snapshot 2026-12-20T17:00:36.505Z
+Catalog snapshot 2026-12-20T17:10:36.506Z
 
 Dated catalog sample. Availability and prices may have changed. Check the current marketplace before relying on a listing.
 
@@ -1843,9 +1953,9 @@ per GPU-hour
 
 Snapshot listings
 
-26
+25
 
-from $3.68/GPU-hr
+from $3.72/GPU-hr
 
 ## Named-provider market rates — H200
 
@@ -1863,19 +1973,19 @@ Public list prices reflect the source observation dates above; full report at /g
 
 ## Marketplace catalog snapshot
 
-26 H200 listings observed in the catalog from $3.68/GPU-hr, updated 2026-12-20. Marketplace listings are provider-anonymous by design.
+25 H200 listings observed in the catalog from $3.72/GPU-hr, updated 2026-12-20. Marketplace listings are provider-anonymous by design.
 
 | GPU | Count | vRAM | Region | $/GPU/hr | Instance $/hr | |
-
-| H200 | 1× | 140 GB | US · Central | $3.68 | $3.68 | Check availability |
-
-| H200 | 4× | 140 GB | US · Central | $3.69 | $14.77 | Check availability |
 
 | H200 | 2× | 140 GB | US · Central | $3.72 | $7.44 | Check availability |
 
 | H200 | 2× | 140 GB | US · West | $3.72 | $7.44 | Check availability |
 
 | H200 | 1× | 140 GB | US · West | $3.77 | $3.77 | Check availability |
+
+| H200 | 4× | 140 GB | US · Central | $3.79 | $15.18 | Check availability |
+
+| H200 | 1× | 140 GB | US · Central | $3.84 | $3.84 | Check availability |
 
 | H200 | 1× | 140 GB | Oceania | $3.92 | $3.92 | Check availability |
 
@@ -1885,19 +1995,17 @@ Public list prices reflect the source observation dates above; full report at /g
 
 | H200 | 4× | 140 GB | US · West | $4.04 | $16.16 | Check availability |
 
-| H200 | 2× | 140 GB | Europe · East | $4.29 | $8.58 | Check availability |
-
-| H200 | 1× | 140 GB | Europe · East | $4.32 | $4.32 | Check availability |
+| H200 | 2× | 140 GB | Europe · South | $4.35 | $8.70 | Check availability |
 
 | H200 | 1× | 140 GB | Europe · West | $4.42 | $4.42 | Check availability |
 
+| H200 | 8× | 140 GB | Europe · East | $4.49 | $35.92 | Check availability |
+
 | H200 | 4× | 140 GB | Europe · East | $4.49 | $17.97 | Check availability |
 
-| H200 | 8× | 140 GB | Europe · South | $4.50 | $36.00 | Check availability |
+| H200 | 1× | 140 GB | Europe · East | $4.51 | $4.51 | Check availability |
 
-| H200 | 2× | 140 GB | Europe · South | $4.56 | $9.12 | Check availability |
-
-| H200 | 8× | 140 GB | Europe · East | $4.62 | $36.93 | Check availability |
+| H200 | 2× | 140 GB | Europe · East | $4.55 | $9.10 | Check availability |
 
 | H200 | 8× | 140 GB | Europe · West | $4.68 | $37.45 | Check availability |
 
@@ -1913,11 +2021,11 @@ Public list prices reflect the source observation dates above; full report at /g
 
 | H200 | 1× | 140 GB | Asia · Northeast | $5.16 | $5.16 | Check availability |
 
-| H200 | 1× | 140 GB | Canada | $5.16 | $5.16 | Check availability |
-
 | H200 | 4× | 140 GB | Canada | $5.36 | $21.45 | Check availability |
 
 | H200 | 2× | 140 GB | Canada | $5.37 | $10.73 | Check availability |
+
+| H200 | 1× | 140 GB | Canada | $5.38 | $5.38 | Check availability |
 
 Snapshot 2026-12-20; current view on /compute.html .
 
@@ -1931,7 +2039,7 @@ Snapshot 2026-12-20; current view on /compute.html .
 
 | Highest tracked public rate | $5.26 | $3790 |
 
-| Cheapest sampled marketplace listing | $3.68 | $2650 |
+| Cheapest sampled marketplace listing | $3.72 | $2678 |
 
 720 hours ≈ one month of continuous single-GPU runtime. Multiply by GPU count for multi-GPU nodes.
 
@@ -1948,7 +2056,7 @@ Public on-demand rates tracked by Omega Gradient range from $2.60 to $5.26 per G
 
 ### Was a H200 listed in the catalog snapshot?
 
-26 H200 listings observed in the catalog from $3.68/GPU-hr, updated 2026-12-20. Check current availability at omegagradient.com/compute.html.
+25 H200 listings observed in the catalog from $3.72/GPU-hr, updated 2026-12-20. Check current availability at omegagradient.com/compute.html.
 
 ### What does a H200 cost per month?
 
@@ -1973,7 +2081,7 @@ Report assembled 2026-12-20T17:02:42.159Z
 
 Source observations: 2026-12-20T17:02:11.558Z. Report assembled 2026-12-20T17:02:42.159Z; assembly does not refresh source evidence.
 
-Catalog snapshot 2026-12-20T17:00:36.505Z
+Catalog snapshot 2026-12-20T17:10:36.506Z
 
 Dated catalog sample. Availability and prices may have changed. Check the current marketplace before relying on a listing.
 
@@ -2081,13 +2189,13 @@ Cloud GPU Price Index · B300
 
 # B300 Cloud Pricing 2026: $5.89–$17.80/hr Across 11 Providers
 
-The sampled NVIDIA B300 rates have a minimum included rate of $5.89 , a median provider-average rate of $9.50 , and a maximum included rate of $17.80 per GPU-hour across 11 cloud providers with verified public rates (20 price rows, report assembled 2026-12-20). 6 B300 listings observed in the catalog from $9.90/GPU-hr, updated 2026-12-20.
+The sampled NVIDIA B300 rates have a minimum included rate of $5.89 , a median provider-average rate of $9.50 , and a maximum included rate of $17.80 per GPU-hour across 11 cloud providers with verified public rates (20 price rows, report assembled 2026-12-20). 9 B300 listings observed in the catalog from $9.90/GPU-hr, updated 2026-12-20.
 
 Report assembled 2026-12-20T17:02:42.159Z
 
 Source observations: 2026-11-02T00:00:00.000Z to 2026-12-20T17:02:11.558Z. Report assembled 2026-12-20T17:02:42.159Z; assembly does not refresh source evidence.
 
-Catalog snapshot 2026-12-20T17:00:36.505Z
+Catalog snapshot 2026-12-20T17:10:36.506Z
 
 Dated catalog sample. Availability and prices may have changed. Check the current marketplace before relying on a listing.
 
@@ -2111,7 +2219,7 @@ per GPU-hour
 
 Snapshot listings
 
-6
+9
 
 from $9.90/GPU-hr
 
@@ -2147,7 +2255,7 @@ Public list prices reflect the source observation dates above; full report at /g
 
 ## Marketplace catalog snapshot
 
-6 B300 listings observed in the catalog from $9.90/GPU-hr, updated 2026-12-20. Marketplace listings are provider-anonymous by design.
+9 B300 listings observed in the catalog from $9.90/GPU-hr, updated 2026-12-20. Marketplace listings are provider-anonymous by design.
 
 | GPU | Count | vRAM | Region | $/GPU/hr | Instance $/hr | |
 
@@ -2161,7 +2269,13 @@ Public list prices reflect the source observation dates above; full report at /g
 
 | B300 | 1× | 269 GB | Latin America | $10.41 | $10.41 | Check availability |
 
-| B300 | 2× | 269 GB | US · West | $11.35 | $22.69 | Check availability |
+| B300 | 1× | 269 GB | Europe · West | $10.89 | $10.89 | Check availability |
+
+| B300 | 1× | 269 GB | US · West | $11.03 | $11.03 | Check availability |
+
+| B300 | 2× | 269 GB | US · West | $11.18 | $22.36 | Check availability |
+
+| B300 | 4× | 269 GB | US · West | $12.38 | $49.53 | Check availability |
 
 Snapshot 2026-12-20; current view on /compute.html .
 
@@ -2192,7 +2306,7 @@ Public on-demand rates tracked by Omega Gradient range from $5.89 to $17.80 per 
 
 ### Was a B300 listed in the catalog snapshot?
 
-6 B300 listings observed in the catalog from $9.90/GPU-hr, updated 2026-12-20. Check current availability at omegagradient.com/compute.html.
+9 B300 listings observed in the catalog from $9.90/GPU-hr, updated 2026-12-20. Check current availability at omegagradient.com/compute.html.
 
 ### What does a B300 cost per month?
 
@@ -2217,7 +2331,7 @@ Report assembled 2026-12-20T17:02:42.159Z
 
 Source observations: 2026-12-20T17:02:11.558Z. Report assembled 2026-12-20T17:02:42.159Z; assembly does not refresh source evidence.
 
-Catalog snapshot 2026-12-20T17:00:36.505Z
+Catalog snapshot 2026-12-20T17:10:36.506Z
 
 Dated catalog sample. Availability and prices may have changed. Check the current marketplace before relying on a listing.
 
@@ -2277,25 +2391,25 @@ Public list prices reflect the source observation dates above; full report at /g
 
 | A100 | 2× | 40 GB | Asia · Northeast | $0.46 | $0.92 | Check availability |
 
+| A100 | 1× | 40 GB | US · West | $0.60 | $0.60 | Check availability |
+
 | A100 | 2× | 40 GB | US · Central | $0.60 | $1.20 | Check availability |
 
 | A100 | 2× | 40 GB | Global · flexible | $0.61 | $1.23 | Check availability |
 
-| A100 | 1× | 40 GB | Asia · Northeast | $0.65 | $0.65 | Check availability |
+| A100 | 1× | 40 GB | Global · flexible | $0.63 | $0.63 | Check availability |
 
-| A100 | 2× | 40 GB | Europe · East | $0.69 | $1.39 | Check availability |
+| A100 | 1× | 40 GB | Asia · Northeast | $0.65 | $0.65 | Check availability |
 
 | A100 | 1× | 40 GB | Europe · North | $0.71 | $0.71 | Check availability |
 
+| A100 | 2× | 40 GB | Europe · East | $0.71 | $1.42 | Check availability |
+
 | A100 | 1× | 40 GB | Europe · East | $0.74 | $0.74 | Check availability |
-
-| A100 | 1× | 40 GB | Global · flexible | $0.75 | $0.75 | Check availability |
-
-| A100 | 1× | 40 GB | Europe · West | $0.76 | $0.76 | Check availability |
 
 | A100 | 1× | 40 GB | US · Central | $0.76 | $0.76 | Check availability |
 
-| A100 | 1× | 80 GB | US · West | $1.02 | $1.02 | Check availability |
+| A100 | 1× | 40 GB | Europe · West | $0.77 | $0.77 | Check availability |
 
 | A100 | 1× | 80 GB | Europe · South | $1.22 | $1.22 | Check availability |
 
@@ -2369,13 +2483,13 @@ Cloud GPU Price Index · L40S
 
 # L40S Cloud Pricing 2026: $0.60–$3.51/hr Across 5 Providers
 
-The sampled NVIDIA L40S rates have a minimum included rate of $0.60 , a median provider-average rate of $0.89 , and a maximum included rate of $3.51 per GPU-hour across 5 cloud providers with verified public rates (22 price rows, report assembled 2026-12-20). 14 L40S listings observed in the catalog from $0.67/GPU-hr, updated 2026-12-20.
+The sampled NVIDIA L40S rates have a minimum included rate of $0.60 , a median provider-average rate of $0.89 , and a maximum included rate of $3.51 per GPU-hour across 5 cloud providers with verified public rates (22 price rows, report assembled 2026-12-20). 12 L40S listings observed in the catalog from $0.67/GPU-hr, updated 2026-12-20.
 
 Report assembled 2026-12-20T17:02:42.159Z
 
 Source observations: 2026-12-20T17:02:11.558Z. Report assembled 2026-12-20T17:02:42.159Z; assembly does not refresh source evidence.
 
-Catalog snapshot 2026-12-20T17:00:36.505Z
+Catalog snapshot 2026-12-20T17:10:36.506Z
 
 Dated catalog sample. Availability and prices may have changed. Check the current marketplace before relying on a listing.
 
@@ -2399,7 +2513,7 @@ per GPU-hour
 
 Snapshot listings
 
-14
+12
 
 from $0.67/GPU-hr
 
@@ -2423,17 +2537,15 @@ Public list prices reflect the source observation dates above; full report at /g
 
 ## Marketplace catalog snapshot
 
-14 L40S listings observed in the catalog from $0.67/GPU-hr, updated 2026-12-20. Marketplace listings are provider-anonymous by design.
+12 L40S listings observed in the catalog from $0.67/GPU-hr, updated 2026-12-20. Marketplace listings are provider-anonymous by design.
 
 | GPU | Count | vRAM | Region | $/GPU/hr | Instance $/hr | |
 
 | L40S | 2× | 45 GB | Asia · Northeast | $0.67 | $1.34 | Check availability |
 
-| L40S | 1× | 45 GB | Asia · Northeast | $0.68 | $0.68 | Check availability |
-
-| L40S | 2× | 45 GB | Middle East | $0.70 | $1.40 | Check availability |
-
 | L40S | 1× | 45 GB | Middle East | $0.71 | $0.71 | Check availability |
+
+| L40S | 1× | 45 GB | Asia · Southeast | $0.74 | $0.74 | Check availability |
 
 | L40S | 1× | 45 GB | Europe · East | $0.81 | $0.81 | Check availability |
 
@@ -2442,8 +2554,6 @@ Public list prices reflect the source observation dates above; full report at /g
 | L40S | 2× | 45 GB | Global · flexible | $0.89 | $1.78 | Check availability |
 
 | L40S | 1× | 45 GB | Global · flexible | $0.90 | $0.90 | Check availability |
-
-| L40S | 1× | 45 GB | Asia · Southeast | $0.90 | $0.90 | Check availability |
 
 | L40S | 1× | 48 GB | US · Central | $1.08 | $1.08 | Check availability |
 
@@ -2484,7 +2594,7 @@ Public on-demand rates tracked by Omega Gradient range from $0.60 to $3.51 per G
 
 ### Was a L40S listed in the catalog snapshot?
 
-14 L40S listings observed in the catalog from $0.67/GPU-hr, updated 2026-12-20. Check current availability at omegagradient.com/compute.html.
+12 L40S listings observed in the catalog from $0.67/GPU-hr, updated 2026-12-20. Check current availability at omegagradient.com/compute.html.
 
 ### What does a L40S cost per month?
 
@@ -2509,7 +2619,7 @@ Report assembled 2026-12-20T17:02:42.159Z
 
 Source observations: 2026-12-20T17:02:11.558Z. Report assembled 2026-12-20T17:02:42.159Z; assembly does not refresh source evidence.
 
-Catalog snapshot 2026-12-20T17:00:36.505Z
+Catalog snapshot 2026-12-20T17:10:36.506Z
 
 Dated catalog sample. Availability and prices may have changed. Check the current marketplace before relying on a listing.
 
@@ -2621,7 +2731,7 @@ Report assembled 2026-12-20T17:02:42.159Z
 
 Source observations: 2026-12-20T17:02:11.558Z. Report assembled 2026-12-20T17:02:42.159Z; assembly does not refresh source evidence.
 
-Catalog snapshot 2026-12-20T17:00:36.505Z
+Catalog snapshot 2026-12-20T17:10:36.506Z
 
 Dated catalog sample. Availability and prices may have changed. Check the current marketplace before relying on a listing.
 
@@ -2723,7 +2833,7 @@ Report assembled 2026-12-20T17:02:42.159Z
 
 Source observations: 2026-12-20T17:02:11.558Z. Report assembled 2026-12-20T17:02:42.159Z; assembly does not refresh source evidence.
 
-Catalog snapshot 2026-12-20T17:00:36.505Z
+Catalog snapshot 2026-12-20T17:10:36.506Z
 
 Dated catalog sample. Availability and prices may have changed. Check the current marketplace before relying on a listing.
 
@@ -2821,13 +2931,13 @@ Cloud GPU Price Index · A6000
 
 # RTX A6000 Cloud Pricing 2026: $0.70–$0.75/hr Across 2 Providers
 
-The sampled NVIDIA RTX A6000 rates have a minimum included rate of $0.70 , a median provider-average rate of $0.72 , and a maximum included rate of $0.75 per GPU-hour across 2 cloud providers with verified public rates (2 price rows, report assembled 2026-12-20). 7 A6000 listings observed in the catalog from $0.56/GPU-hr, updated 2026-12-20.
+The sampled NVIDIA RTX A6000 rates have a minimum included rate of $0.70 , a median provider-average rate of $0.72 , and a maximum included rate of $0.75 per GPU-hour across 2 cloud providers with verified public rates (2 price rows, report assembled 2026-12-20). 8 A6000 listings observed in the catalog from $0.56/GPU-hr, updated 2026-12-20.
 
 Report assembled 2026-12-20T17:02:42.159Z
 
 Source observations: 2026-12-20T17:02:11.558Z. Report assembled 2026-12-20T17:02:42.159Z; assembly does not refresh source evidence.
 
-Catalog snapshot 2026-12-20T17:00:36.505Z
+Catalog snapshot 2026-12-20T17:10:36.506Z
 
 Dated catalog sample. Availability and prices may have changed. Check the current marketplace before relying on a listing.
 
@@ -2851,7 +2961,7 @@ per GPU-hour
 
 Snapshot listings
 
-7
+8
 
 from $0.56/GPU-hr
 
@@ -2869,9 +2979,11 @@ Public list prices reflect the source observation dates above; full report at /g
 
 ## Marketplace catalog snapshot
 
-7 A6000 listings observed in the catalog from $0.56/GPU-hr, updated 2026-12-20. Marketplace listings are provider-anonymous by design.
+8 A6000 listings observed in the catalog from $0.56/GPU-hr, updated 2026-12-20. Marketplace listings are provider-anonymous by design.
 
 | GPU | Count | vRAM | Region | $/GPU/hr | Instance $/hr | |
+
+| RTX A6000 | 2× | 48 GB | Canada | $0.56 | $1.11 | Check availability |
 
 | RTX A6000 | 1× | 48 GB | Canada | $0.56 | $0.56 | Check availability |
 
@@ -2899,7 +3011,7 @@ Snapshot 2026-12-20; current view on /compute.html .
 
 | Highest tracked public rate | $0.75 | $540 |
 
-| Cheapest sampled marketplace listing | $0.56 | $403 |
+| Cheapest sampled marketplace listing | $0.56 | $400 |
 
 720 hours ≈ one month of continuous single-GPU runtime. Multiply by GPU count for multi-GPU nodes.
 
@@ -2916,7 +3028,7 @@ Public on-demand rates tracked by Omega Gradient range from $0.70 to $0.75 per G
 
 ### Was a RTX A6000 listed in the catalog snapshot?
 
-7 A6000 listings observed in the catalog from $0.56/GPU-hr, updated 2026-12-20. Check current availability at omegagradient.com/compute.html.
+8 A6000 listings observed in the catalog from $0.56/GPU-hr, updated 2026-12-20. Check current availability at omegagradient.com/compute.html.
 
 ### What does a RTX A6000 cost per month?
 
@@ -2935,13 +3047,13 @@ Cloud GPU Price Index · A4000
 
 # RTX A4000 Cloud Pricing 2026: $0.76/hr Across 1 Provider
 
-The sampled NVIDIA RTX A4000 rates have a minimum included rate of $0.76 , a median provider-average rate of $0.76 , and a maximum included rate of $0.76 per GPU-hour across 1 cloud provider with verified public rates (1 price rows, report assembled 2026-12-20). 6 A4000 listings observed in the catalog from $0.14/GPU-hr, updated 2026-12-20.
+The sampled NVIDIA RTX A4000 rates have a minimum included rate of $0.76 , a median provider-average rate of $0.76 , and a maximum included rate of $0.76 per GPU-hour across 1 cloud provider with verified public rates (1 price rows, report assembled 2026-12-20). 6 A4000 listings observed in the catalog from $0.13/GPU-hr, updated 2026-12-20.
 
 Report assembled 2026-12-20T17:02:42.159Z
 
 Source observations: 2026-12-20T17:02:11.558Z. Report assembled 2026-12-20T17:02:42.159Z; assembly does not refresh source evidence.
 
-Catalog snapshot 2026-12-20T17:00:36.505Z
+Catalog snapshot 2026-12-20T17:10:36.506Z
 
 Dated catalog sample. Availability and prices may have changed. Check the current marketplace before relying on a listing.
 
@@ -2967,7 +3079,7 @@ Snapshot listings
 
 6
 
-from $0.14/GPU-hr
+from $0.13/GPU-hr
 
 ## Named-provider market rates — A4000
 
@@ -2981,13 +3093,13 @@ Public list prices reflect the source observation dates above; full report at /g
 
 ## Marketplace catalog snapshot
 
-6 A4000 listings observed in the catalog from $0.14/GPU-hr, updated 2026-12-20. Marketplace listings are provider-anonymous by design.
+6 A4000 listings observed in the catalog from $0.13/GPU-hr, updated 2026-12-20. Marketplace listings are provider-anonymous by design.
 
 | GPU | Count | vRAM | Region | $/GPU/hr | Instance $/hr | |
 
-| RTX A4000 | 2× | 16 GB | Europe · East | $0.14 | $0.27 | Check availability |
+| RTX A4000 | 2× | 16 GB | US · West | $0.13 | $0.26 | Check availability |
 
-| RTX A4000 | 1× | 15 GB | Asia · Northeast | $0.15 | $0.15 | Check availability |
+| RTX A4000 | 1× | 16 GB | Europe · East | $0.15 | $0.15 | Check availability |
 
 | RTX A4000 | 1× | 16 GB | Europe · North | $0.17 | $0.17 | Check availability |
 
@@ -3009,7 +3121,7 @@ Snapshot 2026-12-20; current view on /compute.html .
 
 | Highest tracked public rate | $0.76 | $547 |
 
-| Cheapest sampled marketplace listing | $0.14 | $97 |
+| Cheapest sampled marketplace listing | $0.13 | $94 |
 
 720 hours ≈ one month of continuous single-GPU runtime. Multiply by GPU count for multi-GPU nodes.
 
@@ -3026,7 +3138,7 @@ Omega Gradient's dated report includes one public on-demand rate for this GPU: $
 
 ### Was a RTX A4000 listed in the catalog snapshot?
 
-6 A4000 listings observed in the catalog from $0.14/GPU-hr, updated 2026-12-20. Check current availability at omegagradient.com/compute.html.
+6 A4000 listings observed in the catalog from $0.13/GPU-hr, updated 2026-12-20. Check current availability at omegagradient.com/compute.html.
 
 ### What does a RTX A4000 cost per month?
 
@@ -3051,7 +3163,7 @@ Report assembled 2026-12-20T17:02:42.159Z
 
 Source observations: 2026-12-20T17:02:11.558Z. Report assembled 2026-12-20T17:02:42.159Z; assembly does not refresh source evidence.
 
-Catalog snapshot 2026-12-20T17:00:36.505Z
+Catalog snapshot 2026-12-20T17:10:36.506Z
 
 Dated catalog sample. Availability and prices may have changed. Check the current marketplace before relying on a listing.
 
@@ -3145,7 +3257,7 @@ Report assembled 2026-12-20T17:02:42.159Z
 
 Source observations: 2026-12-20T17:02:11.558Z. Report assembled 2026-12-20T17:02:42.159Z; assembly does not refresh source evidence.
 
-Catalog snapshot 2026-12-20T17:00:36.505Z
+Catalog snapshot 2026-12-20T17:10:36.506Z
 
 Dated catalog sample. Availability and prices may have changed. Check the current marketplace before relying on a listing.
 
@@ -3249,7 +3361,7 @@ Report assembled 2026-12-20T17:02:42.159Z
 
 Source observations: 2026-11-02T00:00:00.000Z to 2026-12-07T00:00:00.000Z. Report assembled 2026-12-20T17:02:42.159Z; assembly does not refresh source evidence.
 
-Catalog snapshot 2026-12-20T17:00:36.505Z
+Catalog snapshot 2026-12-20T17:10:36.506Z
 
 Dated catalog sample. Availability and prices may have changed. Check the current marketplace before relying on a listing.
 
@@ -3331,7 +3443,7 @@ At the median tracked rate of $16.96/GPU-hr, one GPU running a full 720-hour mon
 Included public rate observations collected by Omega Gradient; dates can vary by source. Provider-normalized average: average SKUs/offers within each provider and GPU family first, then average provider means so one marketplace does not dominate.
 
 ----------------------------------------------------------------------
-# GPU Availability Snapshot (2026): 200 Sampled Listings From $0.06/hr | Omega Gradient
+# GPU Availability Snapshot (2026): 194 Sampled Listings From $0.06/hr | Omega Gradient
 URL: https://omegagradient.com/gpus/availability.html
 Report assembled: 2026-12-20T17:02:42.159Z
 
@@ -3339,21 +3451,21 @@ Cloud GPU Price Index · Catalog Snapshot
 
 # GPU availability snapshot
 
-200 GPU listings across 55 models were listed in the 2026-12-20 catalog snapshot, from $0.06/GPU-hr (a GTX 1080). Listings are provider-anonymous; confirm availability in the marketplace before deploying.
+194 GPU listings across 49 models were listed in the 2026-12-20 catalog snapshot, from $0.06/GPU-hr (a GTX 1070 TI). Listings are provider-anonymous; confirm availability in the marketplace before deploying.
 
-Catalog snapshot 2026-12-20T17:00:36.505Z
+Catalog snapshot 2026-12-20T17:10:36.506Z
 
 Dated catalog sample. Availability and prices may have changed. Check the current marketplace before relying on a listing.
 
-Snapshot taken 2026-12-20T17:00:36.505Z; current view on /compute.html .
+Snapshot taken 2026-12-20T17:10:36.506Z; current view on /compute.html .
 
-## B300 — 6 in snapshot, from $9.90/GPU-hr
+## B300 — 9 in snapshot, from $9.90/GPU-hr
 
 | GPU | Count | vRAM | Region | Fabric | $/GPU/hr | Instance $/hr | |
 
 | B300 | 8× | 288 GB | Global · flexible | SXM | $9.90 | $79.21 | Check availability |
 
-| B300 | 4× | 269 GB | Asia · Southeast | PCIe | $10.32 | $41.27 | Check availability |
+| B300 | 4× | 269 GB | Asia · Southeast | NVLink | $10.32 | $41.27 | Check availability |
 
 | B300 | 4× | 269 GB | Latin America | NVLink | $10.34 | $41.35 | Check availability |
 
@@ -3361,7 +3473,13 @@ Snapshot taken 2026-12-20T17:00:36.505Z; current view on /compute.html .
 
 | B300 | 1× | 269 GB | Latin America | NVLink | $10.41 | $10.41 | Check availability |
 
-| B300 | 2× | 269 GB | US · West | NVLink | $11.35 | $22.69 | Check availability |
+| B300 | 1× | 269 GB | Europe · West | NVLink | $10.89 | $10.89 | Check availability |
+
+| B300 | 1× | 269 GB | US · West | NVLink | $11.03 | $11.03 | Check availability |
+
+| B300 | 2× | 269 GB | US · West | NVLink | $11.18 | $22.36 | Check availability |
+
+| B300 | 4× | 269 GB | US · West | PCIe | $12.38 | $49.53 | Check availability |
 
 ## B200 — 8 in snapshot, from $7.51/GPU-hr
 
@@ -3393,19 +3511,19 @@ Snapshot taken 2026-12-20T17:00:36.505Z; current view on /compute.html .
 
 | GB200 | 1× | 185 GB | Asia · Southeast | NVLink | $10.41 | $10.41 | Check availability |
 
-## H200 — 26 in snapshot, from $3.68/GPU-hr
+## H200 — 25 in snapshot, from $3.72/GPU-hr
 
 | GPU | Count | vRAM | Region | Fabric | $/GPU/hr | Instance $/hr | |
-
-| H200 | 1× | 140 GB | US · Central | PCIe | $3.68 | $3.68 | Check availability |
-
-| H200 | 4× | 140 GB | US · Central | NVLink | $3.69 | $14.77 | Check availability |
 
 | H200 | 2× | 140 GB | US · Central | NVLink | $3.72 | $7.44 | Check availability |
 
 | H200 | 2× | 140 GB | US · West | PCIe | $3.72 | $7.44 | Check availability |
 
-| H200 | 1× | 140 GB | US · West | NVLink | $3.77 | $3.77 | Check availability |
+| H200 | 1× | 140 GB | US · West | PCIe | $3.77 | $3.77 | Check availability |
+
+| H200 | 4× | 140 GB | US · Central | NVLink | $3.79 | $15.18 | Check availability |
+
+| H200 | 1× | 140 GB | US · Central | NVLink | $3.84 | $3.84 | Check availability |
 
 | H200 | 1× | 140 GB | Oceania | NVLink | $3.92 | $3.92 | Check availability |
 
@@ -3415,19 +3533,17 @@ Snapshot taken 2026-12-20T17:00:36.505Z; current view on /compute.html .
 
 | H200 | 4× | 140 GB | US · West | NVLink | $4.04 | $16.16 | Check availability |
 
-| H200 | 2× | 140 GB | Europe · East | NVLink | $4.29 | $8.58 | Check availability |
-
-| H200 | 1× | 140 GB | Europe · East | NVLink | $4.32 | $4.32 | Check availability |
+| H200 | 2× | 140 GB | Europe · South | NVLink | $4.35 | $8.70 | Check availability |
 
 | H200 | 1× | 140 GB | Europe · West | NVLink | $4.42 | $4.42 | Check availability |
 
-| H200 | 4× | 140 GB | Europe · East | PCIe | $4.49 | $17.97 | Check availability |
+| H200 | 8× | 140 GB | Europe · East | NVLink | $4.49 | $35.92 | Check availability |
 
-| H200 | 8× | 140 GB | Europe · South | NVLink | $4.50 | $36.00 | Check availability |
+| H200 | 4× | 140 GB | Europe · East | NVLink | $4.49 | $17.97 | Check availability |
 
-| H200 | 2× | 140 GB | Europe · South | NVLink | $4.56 | $9.12 | Check availability |
+| H200 | 1× | 140 GB | Europe · East | NVLink | $4.51 | $4.51 | Check availability |
 
-| H200 | 8× | 140 GB | Europe · East | NVLink | $4.62 | $36.93 | Check availability |
+| H200 | 2× | 140 GB | Europe · East | NVLink | $4.55 | $9.10 | Check availability |
 
 | H200 | 8× | 140 GB | Europe · West | PCIe | $4.68 | $37.45 | Check availability |
 
@@ -3443,29 +3559,29 @@ Snapshot taken 2026-12-20T17:00:36.505Z; current view on /compute.html .
 
 | H200 | 1× | 140 GB | Asia · Northeast | PCIe | $5.16 | $5.16 | Check availability |
 
-| H200 | 1× | 140 GB | Canada | PCIe | $5.16 | $5.16 | Check availability |
-
 | H200 | 4× | 140 GB | Canada | PCIe | $5.36 | $21.45 | Check availability |
 
 | H200 | 2× | 140 GB | Canada | PCIe | $5.37 | $10.73 | Check availability |
 
-## H100 — 15 in snapshot, from $1.92/GPU-hr
+| H200 | 1× | 140 GB | Canada | PCIe | $5.38 | $5.38 | Check availability |
+
+## H100 — 13 in snapshot, from $1.92/GPU-hr
 
 | GPU | Count | vRAM | Region | Fabric | $/GPU/hr | Instance $/hr | |
 
 | H100 | 2× | 80 GB | US · West | NVLink | $1.92 | $3.84 | Check availability |
 
-| H100 | 1× | 80 GB | US · West | NVLink | $1.99 | $1.99 | Check availability |
+| H100 | 1× | 94 GB | US · East | PCIe | $2.30 | $2.30 | Check availability |
 
 | H100 | 1× | 80 GB | India | NVLink | $2.40 | $2.40 | Check availability |
 
 | H100 | 2× | 80 GB | US · Central | NVLink | $2.80 | $5.60 | Check availability |
 
-| H100 | 1× | 80 GB | Global · flexible | NVLink | $2.88 | $2.88 | Check availability |
-
 | H100 | 4× | 80 GB | Global · flexible | NVLink | $2.94 | $11.76 | Check availability |
 
 | H100 | 2× | 80 GB | Global · flexible | NVLink | $2.94 | $5.89 | Check availability |
+
+| H100 | 1× | 80 GB | Global · flexible | NVLink | $2.96 | $2.96 | Check availability |
 
 | H100 | 1× | 80 GB | US · Central | PCIe | $3.45 | $3.45 | Check availability |
 
@@ -3478,10 +3594,6 @@ Snapshot taken 2026-12-20T17:00:36.505Z; current view on /compute.html .
 | H100 | 2× | 80 GB | Asia · Southeast | PCIe | $3.77 | $7.53 | Check availability |
 
 | H100 | 1× | 80 GB | Asia · Southeast | PCIe | $3.79 | $3.79 | Check availability |
-
-| H100 | 4× | 80 GB | US · Central | SXM | $4.50 | $18.00 | Check availability |
-
-| H100 | 1× | 80 GB | US · East | SXM | $4.80 | $4.80 | Check availability |
 
 ## A100-80G — 7 in snapshot, from $1.49/GPU-hr
 
@@ -3507,25 +3619,25 @@ Snapshot taken 2026-12-20T17:00:36.505Z; current view on /compute.html .
 
 | A100 | 2× | 40 GB | Asia · Northeast | PCIe | $0.46 | $0.92 | Check availability |
 
+| A100 | 1× | 40 GB | US · West | PCIe | $0.60 | $0.60 | Check availability |
+
 | A100 | 2× | 40 GB | US · Central | PCIe | $0.60 | $1.20 | Check availability |
 
 | A100 | 2× | 40 GB | Global · flexible | NVLink | $0.61 | $1.23 | Check availability |
 
-| A100 | 1× | 40 GB | Asia · Northeast | PCIe | $0.65 | $0.65 | Check availability |
+| A100 | 1× | 40 GB | Global · flexible | PCIe | $0.63 | $0.63 | Check availability |
 
-| A100 | 2× | 40 GB | Europe · East | PCIe | $0.69 | $1.39 | Check availability |
+| A100 | 1× | 40 GB | Asia · Northeast | PCIe | $0.65 | $0.65 | Check availability |
 
 | A100 | 1× | 40 GB | Europe · North | PCIe | $0.71 | $0.71 | Check availability |
 
+| A100 | 2× | 40 GB | Europe · East | PCIe | $0.71 | $1.42 | Check availability |
+
 | A100 | 1× | 40 GB | Europe · East | PCIe | $0.74 | $0.74 | Check availability |
 
-| A100 | 1× | 40 GB | Global · flexible | PCIe | $0.75 | $0.75 | Check availability |
+| A100 | 1× | 40 GB | US · Central | NVLink | $0.76 | $0.76 | Check availability |
 
-| A100 | 1× | 40 GB | Europe · West | PCIe | $0.76 | $0.76 | Check availability |
-
-| A100 | 1× | 40 GB | US · Central | PCIe | $0.76 | $0.76 | Check availability |
-
-| A100 | 1× | 80 GB | US · West | PCIe | $1.02 | $1.02 | Check availability |
+| A100 | 1× | 40 GB | Europe · West | PCIe | $0.77 | $0.77 | Check availability |
 
 | A100 | 1× | 80 GB | Europe · South | NVLink | $1.22 | $1.22 | Check availability |
 
@@ -3537,31 +3649,31 @@ Snapshot taken 2026-12-20T17:00:36.505Z; current view on /compute.html .
 
 | A100 | 8× | 40 GB | US · West | PCIe | $2.19 | $17.52 | Check availability |
 
-## RTX PRO 6000 — 11 in snapshot, from $1.28/GPU-hr
+## RTX PRO 6000 — 11 in snapshot, from $1.31/GPU-hr
 
 | GPU | Count | vRAM | Region | Fabric | $/GPU/hr | Instance $/hr | |
 
-| RTX PRO 6000 | 1× | 96 GB | Oceania | PCIe | $1.28 | $1.28 | Check availability |
-
 | RTX PRO 6000 | 1× | 96 GB | Global · flexible | PCIe | $1.31 | $1.31 | Check availability |
 
-| RTX PRO 6000 | 1× | 96 GB | Europe · East | PCIe | $1.40 | $1.40 | Check availability |
+| RTX PRO 6000 | 1× | 96 GB | Europe · East | PCIe | $1.33 | $1.33 | Check availability |
 
-| RTX PRO 6000 | 1× | 96 GB | Asia · Northeast | PCIe | $1.48 | $1.48 | Check availability |
+| RTX PRO 6000 | 1× | 96 GB | US · East | PCIe | $1.34 | $1.34 | Check availability |
 
-| RTX PRO 6000 | 1× | 96 GB | Asia · Southeast | PCIe | $1.49 | $1.49 | Check availability |
+| RTX PRO 6000 | 1× | 96 GB | Asia · Northeast | PCIe | $1.46 | $1.46 | Check availability |
 
 | RTX PRO 6000 | 1× | 96 GB | India | PCIe | $1.50 | $1.50 | Check availability |
 
-| RTX PRO 6000 | 1× | 96 GB | US · East | PCIe | $1.65 | $1.65 | Check availability |
+| RTX PRO 6000 | 1× | 96 GB | Europe · North | PCIe | $1.52 | $1.52 | Check availability |
 
-| RTX PRO 6000 | 1× | 96 GB | US · Central | PCIe | $1.67 | $1.67 | Check availability |
+| RTX PRO 6000 | 1× | 96 GB | US · Central | PCIe | $1.55 | $1.55 | Check availability |
+
+| RTX PRO 6000 | 1× | 96 GB | Asia · Southeast | PCIe | $1.61 | $1.61 | Check availability |
+
+| RTX PRO 6000 | 1× | 96 GB | Oceania | PCIe | $1.62 | $1.62 | Check availability |
+
+| RTX PRO 6000 | 1× | 96 GB | Europe · South | PCIe | $1.64 | $1.64 | Check availability |
 
 | RTX PRO 6000 | 1× | 96 GB | US · West | PCIe | $1.71 | $1.71 | Check availability |
-
-| RTX PRO 6000 | 1× | 96 GB | Europe · North | PCIe | $1.73 | $1.73 | Check availability |
-
-| RTX PRO 6000 | 1× | 96 GB | Europe · South | PCIe | $1.74 | $1.74 | Check availability |
 
 ## RTX 6000 Ada — 9 in snapshot, from $0.67/GPU-hr
 
@@ -3581,21 +3693,19 @@ Snapshot taken 2026-12-20T17:00:36.505Z; current view on /compute.html .
 
 | RTX 6000 Ada | 1× | 48 GB | Asia · Southeast | PCIe | $0.80 | $0.80 | Check availability |
 
-| RTX 6000 Ada | 2× | 48 GB | Europe · North | PCIe | $0.90 | $1.80 | Check availability |
+| RTX 6000 Ada | 1× | 48 GB | US · East | PCIe | $0.90 | $0.90 | Check availability |
 
 | RTX 6000 Ada | 1× | 48 GB | Europe · North | PCIe | $0.92 | $0.92 | Check availability |
 
-## L40S — 14 in snapshot, from $0.67/GPU-hr
+## L40S — 12 in snapshot, from $0.67/GPU-hr
 
 | GPU | Count | vRAM | Region | Fabric | $/GPU/hr | Instance $/hr | |
 
 | L40S | 2× | 45 GB | Asia · Northeast | PCIe | $0.67 | $1.34 | Check availability |
 
-| L40S | 1× | 45 GB | Asia · Northeast | PCIe | $0.68 | $0.68 | Check availability |
-
-| L40S | 2× | 45 GB | Middle East | PCIe | $0.70 | $1.40 | Check availability |
-
 | L40S | 1× | 45 GB | Middle East | PCIe | $0.71 | $0.71 | Check availability |
+
+| L40S | 1× | 45 GB | Asia · Southeast | PCIe | $0.74 | $0.74 | Check availability |
 
 | L40S | 1× | 45 GB | Europe · East | PCIe | $0.81 | $0.81 | Check availability |
 
@@ -3604,8 +3714,6 @@ Snapshot taken 2026-12-20T17:00:36.505Z; current view on /compute.html .
 | L40S | 2× | 45 GB | Global · flexible | PCIe | $0.89 | $1.78 | Check availability |
 
 | L40S | 1× | 45 GB | Global · flexible | PCIe | $0.90 | $0.90 | Check availability |
-
-| L40S | 1× | 45 GB | Asia · Southeast | PCIe | $0.90 | $0.90 | Check availability |
 
 | L40S | 1× | 48 GB | US · Central | PCIe | $1.08 | $1.08 | Check availability |
 
@@ -3649,9 +3757,11 @@ Snapshot taken 2026-12-20T17:00:36.505Z; current view on /compute.html .
 
 | L40 | 1× | 48 GB | Canada | PCIe | $1.11 | $1.11 | Check availability |
 
-## RTX A6000 — 7 in snapshot, from $0.56/GPU-hr
+## RTX A6000 — 8 in snapshot, from $0.56/GPU-hr
 
 | GPU | Count | vRAM | Region | Fabric | $/GPU/hr | Instance $/hr | |
+
+| RTX A6000 | 2× | 48 GB | Canada | PCIe | $0.56 | $1.11 | Check availability |
 
 | RTX A6000 | 1× | 48 GB | Canada | PCIe | $0.56 | $0.56 | Check availability |
 
@@ -3675,9 +3785,11 @@ Snapshot taken 2026-12-20T17:00:36.505Z; current view on /compute.html .
 
 | A10 | 1× | 24 GB | US · West | PCIe | $1.42 | $1.42 | Check availability |
 
-## L4 — 4 in snapshot, from $1.05/GPU-hr
+## L4 — 5 in snapshot, from $0.26/GPU-hr
 
 | GPU | Count | vRAM | Region | Fabric | $/GPU/hr | Instance $/hr | |
+
+| L4 | 1× | 22 GB | US · West | PCIe | $0.26 | $0.26 | Check availability |
 
 | L4 | 1× | 24 GB | Europe · West | PCIe | $1.05 | $1.05 | Check availability |
 
@@ -3697,13 +3809,13 @@ Snapshot taken 2026-12-20T17:00:36.505Z; current view on /compute.html .
 
 | RTX A5000 | 1× | 24 GB | US · East | PCIe | $1.57 | $1.57 | Check availability |
 
-## RTX A4000 — 6 in snapshot, from $0.14/GPU-hr
+## RTX A4000 — 6 in snapshot, from $0.13/GPU-hr
 
 | GPU | Count | vRAM | Region | Fabric | $/GPU/hr | Instance $/hr | |
 
-| RTX A4000 | 2× | 16 GB | Europe · East | PCIe | $0.14 | $0.27 | Check availability |
+| RTX A4000 | 2× | 16 GB | US · West | PCIe | $0.13 | $0.26 | Check availability |
 
-| RTX A4000 | 1× | 15 GB | Asia · Northeast | PCIe | $0.15 | $0.15 | Check availability |
+| RTX A4000 | 1× | 16 GB | Europe · East | PCIe | $0.15 | $0.15 | Check availability |
 
 | RTX A4000 | 1× | 16 GB | Europe · North | PCIe | $0.17 | $0.17 | Check availability |
 
@@ -3723,9 +3835,11 @@ Snapshot taken 2026-12-20T17:00:36.505Z; current view on /compute.html .
 
 | V100 | 1× | 32 GB | US · East | PCIe | $2.58 | $2.58 | Check availability |
 
-## A16 — 1 in snapshot, from $0.16/GPU-hr
+## A16 — 2 in snapshot, from $0.15/GPU-hr
 
 | GPU | Count | vRAM | Region | Fabric | $/GPU/hr | Instance $/hr | |
+
+| A16 | 2× | 15 GB | Europe · East | PCIe | $0.15 | $0.31 | Check availability |
 
 | A16 | 1× | 15 GB | Europe · East | PCIe | $0.16 | $0.16 | Check availability |
 
@@ -3759,11 +3873,15 @@ Snapshot taken 2026-12-20T17:00:36.505Z; current view on /compute.html .
 
 | GTX 1070 | 2× | 8 GB | Asia · Northeast | PCIe | $0.07 | $0.13 | Check availability |
 
-## GTX 1080 — 2 in snapshot, from $0.06/GPU-hr
+## GTX 1070 TI — 1 in snapshot, from $0.06/GPU-hr
 
 | GPU | Count | vRAM | Region | Fabric | $/GPU/hr | Instance $/hr | |
 
-| GTX 1080 | 2× | 8 GB | Asia · Northeast | PCIe | $0.06 | $0.11 | Check availability |
+| GTX 1070 TI | 2× | 8 GB | Asia · Northeast | PCIe | $0.06 | $0.11 | Check availability |
+
+## GTX 1080 — 1 in snapshot, from $0.07/GPU-hr
+
+| GPU | Count | vRAM | Region | Fabric | $/GPU/hr | Instance $/hr | |
 
 | GTX 1080 | 1× | 8 GB | Asia · Northeast | PCIe | $0.07 | $0.07 | Check availability |
 
@@ -3773,23 +3891,21 @@ Snapshot taken 2026-12-20T17:00:36.505Z; current view on /compute.html .
 
 | GTX 1080 TI | 4× | 11 GB | Asia · Northeast | PCIe | $0.07 | $0.29 | Check availability |
 
-| GTX 1080 TI | 2× | 11 GB | Asia · Northeast | PCIe | $0.09 | $0.17 | Check availability |
+| GTX 1080 TI | 2× | 11 GB | Asia · Northeast | PCIe | $0.08 | $0.16 | Check availability |
 
 | GTX 1080 TI | 1× | 11 GB | Asia · Northeast | PCIe | $0.09 | $0.09 | Check availability |
 
-## GTX 1660 S — 2 in snapshot, from $0.07/GPU-hr
+## GTX 1660 S — 1 in snapshot, from $0.09/GPU-hr
 
 | GPU | Count | vRAM | Region | Fabric | $/GPU/hr | Instance $/hr | |
-
-| GTX 1660 S | 2× | 6 GB | Asia · Northeast | PCIe | $0.07 | $0.14 | Check availability |
 
 | GTX 1660 S | 1× | 6 GB | Asia · Southeast | PCIe | $0.09 | $0.09 | Check availability |
 
-## GTX 1660 TI — 1 in snapshot, from $0.11/GPU-hr
+## GTX 1660 TI — 1 in snapshot, from $0.10/GPU-hr
 
 | GPU | Count | vRAM | Region | Fabric | $/GPU/hr | Instance $/hr | |
 
-| GTX 1660 TI | 1× | 6 GB | Europe · West | PCIe | $0.11 | $0.11 | Check availability |
+| GTX 1660 TI | 2× | 6 GB | Europe · West | PCIe | $0.10 | $0.20 | Check availability |
 
 ## GTX TITAN X — 1 in snapshot, from $0.10/GPU-hr
 
@@ -3803,7 +3919,7 @@ Snapshot taken 2026-12-20T17:00:36.505Z; current view on /compute.html .
 
 | P100 | 2× | 16 GB | US · Central | PCIe | $0.12 | $0.23 | Check availability |
 
-| P100 | 1× | 16 GB | US · Central | PCIe | $0.13 | $0.13 | Check availability |
+| P100 | 1× | 16 GB | US · Central | PCIe | $0.14 | $0.14 | Check availability |
 
 ## Q RTX 8000 — 1 in snapshot, from $0.29/GPU-hr
 
@@ -3819,17 +3935,13 @@ Snapshot taken 2026-12-20T17:00:36.505Z; current view on /compute.html .
 
 | QUADRO P4000 | 1× | 8 GB | US · West | PCIe | $0.10 | $0.10 | Check availability |
 
-## RTX 2060 — 1 in snapshot, from $0.09/GPU-hr
+## RTX 2060 — 2 in snapshot, from $0.08/GPU-hr
 
 | GPU | Count | vRAM | Region | Fabric | $/GPU/hr | Instance $/hr | |
+
+| RTX 2060 | 2× | 12 GB | Asia · Northeast | PCIe | $0.08 | $0.16 | Check availability |
 
 | RTX 2060 | 1× | 12 GB | Asia · Northeast | PCIe | $0.09 | $0.09 | Check availability |
-
-## RTX 2070 — 1 in snapshot, from $0.08/GPU-hr
-
-| GPU | Count | vRAM | Region | Fabric | $/GPU/hr | Instance $/hr | |
-
-| RTX 2070 | 2× | 8 GB | Asia · Northeast | PCIe | $0.08 | $0.16 | Check availability |
 
 ## RTX 2070S — 2 in snapshot, from $0.07/GPU-hr
 
@@ -3839,37 +3951,27 @@ Snapshot taken 2026-12-20T17:00:36.505Z; current view on /compute.html .
 
 | RTX 2070S | 2× | 8 GB | Asia · Northeast | PCIe | $0.08 | $0.16 | Check availability |
 
-## RTX 2080 TI — 2 in snapshot, from $0.11/GPU-hr
+## RTX 2080 TI — 1 in snapshot, from $0.17/GPU-hr
 
 | GPU | Count | vRAM | Region | Fabric | $/GPU/hr | Instance $/hr | |
 
-| RTX 2080 TI | 1× | 11 GB | Canada | PCIe | $0.11 | $0.11 | Check availability |
+| RTX 2080 TI | 1× | 11 GB | US · Central | PCIe | $0.17 | $0.17 | Check availability |
 
-| RTX 2080 TI | 1× | 11 GB | US · Central | NVLink | $0.18 | $0.18 | Check availability |
-
-## RTX 3060 — 1 in snapshot, from $0.15/GPU-hr
+## RTX 3060 — 2 in snapshot, from $0.08/GPU-hr
 
 | GPU | Count | vRAM | Region | Fabric | $/GPU/hr | Instance $/hr | |
 
-| RTX 3060 | 1× | 12 GB | US · Central | PCIe | $0.15 | $0.15 | Check availability |
+| RTX 3060 | 1× | 12 GB | Europe · East | PCIe | $0.08 | $0.08 | Check availability |
 
-## RTX 3060 LAPTOP — 1 in snapshot, from $0.11/GPU-hr
+| RTX 3060 | 2× | 12 GB | Canada | PCIe | $0.14 | $0.28 | Check availability |
+
+## RTX 3060 LAPTOP — 2 in snapshot, from $0.10/GPU-hr
 
 | GPU | Count | vRAM | Region | Fabric | $/GPU/hr | Instance $/hr | |
+
+| RTX 3060 LAPTOP | 2× | 12 GB | Oceania | PCIe | $0.10 | $0.19 | Check availability |
 
 | RTX 3060 LAPTOP | 1× | 12 GB | Oceania | PCIe | $0.11 | $0.11 | Check availability |
-
-## RTX 3070 — 1 in snapshot, from $0.10/GPU-hr
-
-| GPU | Count | vRAM | Region | Fabric | $/GPU/hr | Instance $/hr | |
-
-| RTX 3070 | 2× | 8 GB | Asia · Southeast | PCIe | $0.10 | $0.19 | Check availability |
-
-## RTX 3070 LAPTOP — 1 in snapshot, from $0.13/GPU-hr
-
-| GPU | Count | vRAM | Region | Fabric | $/GPU/hr | Instance $/hr | |
-
-| RTX 3070 LAPTOP | 1× | 8 GB | US · West | PCIe | $0.13 | $0.13 | Check availability |
 
 ## RTX 3070 TI — 1 in snapshot, from $0.15/GPU-hr
 
@@ -3877,47 +3979,29 @@ Snapshot taken 2026-12-20T17:00:36.505Z; current view on /compute.html .
 
 | RTX 3070 TI | 1× | 8 GB | Canada | PCIe | $0.15 | $0.15 | Check availability |
 
-## RTX 3080 — 1 in snapshot, from $0.21/GPU-hr
+## RTX 3080 TI — 1 in snapshot, from $0.19/GPU-hr
 
 | GPU | Count | vRAM | Region | Fabric | $/GPU/hr | Instance $/hr | |
 
-| RTX 3080 | 1× | 10 GB | US · Central | PCIe | $0.21 | $0.21 | Check availability |
+| RTX 3080 TI | 1× | 12 GB | Europe · West | PCIe | $0.19 | $0.19 | Check availability |
 
-## RTX 3080 TI — 1 in snapshot, from $0.23/GPU-hr
-
-| GPU | Count | vRAM | Region | Fabric | $/GPU/hr | Instance $/hr | |
-
-| RTX 3080 TI | 1× | 12 GB | US · Central | PCIe | $0.23 | $0.23 | Check availability |
-
-## RTX 3090 — 1 in snapshot, from $0.23/GPU-hr
+## RTX 3090 — 1 in snapshot, from $0.24/GPU-hr
 
 | GPU | Count | vRAM | Region | Fabric | $/GPU/hr | Instance $/hr | |
 
-| RTX 3090 | 1× | 24 GB | Asia · Southeast | PCIe | $0.23 | $0.23 | Check availability |
+| RTX 3090 | 1× | 24 GB | Global · flexible | PCIe | $0.24 | $0.24 | Check availability |
 
-## RTX 4060 — 1 in snapshot, from $0.15/GPU-hr
-
-| GPU | Count | vRAM | Region | Fabric | $/GPU/hr | Instance $/hr | |
-
-| RTX 4060 | 1× | 8 GB | Canada | PCIe | $0.15 | $0.15 | Check availability |
-
-## RTX 4060 TI — 1 in snapshot, from $0.12/GPU-hr
+## RTX 4070 — 1 in snapshot, from $0.22/GPU-hr
 
 | GPU | Count | vRAM | Region | Fabric | $/GPU/hr | Instance $/hr | |
 
-| RTX 4060 TI | 1× | 16 GB | Asia · Southeast | PCIe | $0.12 | $0.12 | Check availability |
+| RTX 4070 | 1× | 12 GB | US · West | PCIe | $0.22 | $0.22 | Check availability |
 
-## RTX 4070S — 1 in snapshot, from $0.15/GPU-hr
-
-| GPU | Count | vRAM | Region | Fabric | $/GPU/hr | Instance $/hr | |
-
-| RTX 4070S | 2× | 12 GB | Global · flexible | PCIe | $0.15 | $0.30 | Check availability |
-
-## RTX 4070S TI — 1 in snapshot, from $0.27/GPU-hr
+## RTX 4070S TI — 1 in snapshot, from $0.26/GPU-hr
 
 | GPU | Count | vRAM | Region | Fabric | $/GPU/hr | Instance $/hr | |
 
-| RTX 4070S TI | 1× | 16 GB | Asia · Southeast | PCIe | $0.27 | $0.27 | Check availability |
+| RTX 4070S TI | 1× | 16 GB | Canada | PCIe | $0.26 | $0.26 | Check availability |
 
 ## RTX 4080S — 1 in snapshot, from $0.21/GPU-hr
 
@@ -3933,27 +4017,19 @@ Snapshot taken 2026-12-20T17:00:36.505Z; current view on /compute.html .
 
 | RTX 5060 | 1× | 8 GB | US · West | PCIe | $0.13 | $0.13 | Check availability |
 
-## RTX 5060 TI — 2 in snapshot, from $0.12/GPU-hr
+## RTX 5060 TI — 1 in snapshot, from $0.12/GPU-hr
 
 | GPU | Count | vRAM | Region | Fabric | $/GPU/hr | Instance $/hr | |
 
 | RTX 5060 TI | 2× | 8 GB | US · Central | PCIe | $0.12 | $0.23 | Check availability |
 
-| RTX 5060 TI | 1× | 8 GB | US · East | PCIe | $0.14 | $0.14 | Check availability |
-
 ## RTX 5070 — 2 in snapshot, from $0.14/GPU-hr
 
 | GPU | Count | vRAM | Region | Fabric | $/GPU/hr | Instance $/hr | |
 
-| RTX 5070 | 2× | 12 GB | Asia · Northeast | PCIe | $0.14 | $0.29 | Check availability |
+| RTX 5070 | 2× | 12 GB | Asia · Southeast | PCIe | $0.14 | $0.28 | Check availability |
 
-| RTX 5070 | 1× | 12 GB | Global · flexible | PCIe | $0.16 | $0.16 | Check availability |
-
-## RTX 5070 TI — 1 in snapshot, from $0.20/GPU-hr
-
-| GPU | Count | vRAM | Region | Fabric | $/GPU/hr | Instance $/hr | |
-
-| RTX 5070 TI | 1× | 16 GB | Asia · Northeast | PCIe | $0.20 | $0.20 | Check availability |
+| RTX 5070 | 1× | 12 GB | Asia · Northeast | PCIe | $0.16 | $0.16 | Check availability |
 
 ## TITAN RTX — 1 in snapshot, from $0.19/GPU-hr
 
@@ -3971,11 +4047,11 @@ Snapshot taken 2026-12-20T17:00:36.505Z; current view on /compute.html .
 
 | Scenario | $/GPU-hr | × 720 hrs |
 
-| Cheapest sampled listing (GTX 1080) | $0.06 | $40 |
+| Cheapest sampled listing (GTX 1070 TI) | $0.06 | $40 |
 
-| Median sampled listing rate | $1.10 | $795 |
+| Median sampled listing rate | $1.27 | $911 |
 
-| Highest sampled listing rate | $11.35 | $8168 |
+| Highest sampled listing rate | $12.38 | $8915 |
 
 720 hours ≈ one month of continuous single-GPU runtime. Multiply by GPU count for multi-GPU nodes.
 
@@ -3988,15 +4064,15 @@ On-demand marketplace ↗
 
 ### How many listings were in this catalog snapshot?
 
-200 GPU listings across 55 models were observed in the 2026-12-20 snapshot, from $0.06 to $11.35 per GPU-hour. This page is a fixed snapshot. Check the marketplace for current stock and pricing.
+194 GPU listings across 49 models were observed in the 2026-12-20 snapshot, from $0.06 to $12.38 per GPU-hour. This page is a fixed snapshot. Check the marketplace for current stock and pricing.
 
 ### What was the cheapest GPU in this catalog snapshot?
 
-The lowest-priced listing in this dated snapshot is a GTX 1080 at $0.06/GPU-hour. The median rate across all 200 sampled listings is $1.10/GPU-hour.
+The lowest-priced listing in this dated snapshot is a GTX 1070 TI at $0.06/GPU-hour. The median rate across all 194 sampled listings is $1.27/GPU-hour.
 
 ### What does a sampled listing cost per month?
 
-At the cheapest sampled rate of $0.06/GPU-hr, one GPU running a full 720-hour month costs about $40. At the median sampled rate of $1.10/GPU-hr, about $795.
+At the cheapest sampled rate of $0.06/GPU-hr, one GPU running a full 720-hour month costs about $40. At the median sampled rate of $1.27/GPU-hr, about $911.
 
 ### Why are the listings provider-anonymous?
 

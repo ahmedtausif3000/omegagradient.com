@@ -5,8 +5,17 @@
   <subtitle>Updates to the cloud GPU price index, availability snapshots, reserved-cluster buyer guides and research reports. All prices are dated observations, not quotes.</subtitle>
   <link rel="self" type="application/atom+xml" href="https://omegagradient.com/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://omegagradient.com/"/>
-  <updated>2026-12-20T17:02:42.159Z</updated>
+  <updated>2026-12-20T17:10:36.506Z</updated>
   <author><name>Omega Gradient</name><email>hello@omegagradient.com</email><uri>https://omegagradient.com/</uri></author>
+  <entry>
+    <id>https://omegagradient.com/gpus/availability.html</id>
+    <title>GPU availability snapshot — 194 listings observed 2026-12-20</title>
+    <link rel="alternate" type="text/html" href="https://omegagradient.com/gpus/availability.html"/>
+    <updated>2026-12-20T17:10:36.506Z</updated>
+    <published>2026-12-20T17:10:36.506Z</published>
+    <summary>Provider-anonymous marketplace listings observed in the dated catalog sample.</summary>
+    <author><name>Omega Gradient</name><uri>https://omegagradient.com/</uri></author>
+  </entry>
   <entry>
     <id>https://omegagradient.com/gpu-supplier-pricing.html</id>
     <title>GPU Supplier Pricing Report — Dated Source Observations | Omega Gradient</title>
@@ -152,21 +161,21 @@
     <author><name>Omega Gradient</name><uri>https://omegagradient.com/</uri></author>
   </entry>
   <entry>
-    <id>https://omegagradient.com/gpus/availability.html</id>
-    <title>GPU availability snapshot — 200 listings observed 2026-12-20</title>
-    <link rel="alternate" type="text/html" href="https://omegagradient.com/gpus/availability.html"/>
-    <updated>2026-12-20T17:00:36.505Z</updated>
-    <published>2026-12-20T17:00:36.505Z</published>
-    <summary>Provider-anonymous marketplace listings observed in the dated catalog sample.</summary>
-    <author><name>Omega Gradient</name><uri>https://omegagradient.com/</uri></author>
-  </entry>
-  <entry>
     <id>https://omegagradient.com/clusters/</id>
     <title>Reserved GPU Clusters | Omega Gradient</title>
     <link rel="alternate" type="text/html" href="https://omegagradient.com/clusters/"/>
-    <updated>2026-11-17T00:00:00Z</updated>
-    <published>2026-11-17T00:00:00Z</published>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <published>2026-12-20T00:00:00Z</published>
     <summary>Source and qualify reserved H100, H200, B200, B300, GB200 and GB300 GPU clusters. Omega Gradient normalizes quotes and validates provider infrastructure.</summary>
+    <author><name>Omega Gradient</name><uri>https://omegagradient.com/</uri></author>
+  </entry>
+  <entry>
+    <id>https://omegagradient.com/developers/</id>
+    <title>Developers and AI Agents: MCP Server and Data API | Omega Gradient</title>
+    <link rel="alternate" type="text/html" href="https://omegagradient.com/developers/"/>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <published>2026-12-20T00:00:00Z</published>
+    <summary>Use Omega Gradient&apos;s GPU data from an AI assistant or a script: MCP server, JSON for reserved capacity and GPU prices, OpenAPI, and quote request links.</summary>
     <author><name>Omega Gradient</name><uri>https://omegagradient.com/</uri></author>
   </entry>
   <entry>

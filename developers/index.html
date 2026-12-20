@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="Use Omega Gradient's GPU data from an AI assistant or a script: MCP server, JSON for reserved capacity and GPU prices, OpenAPI, and quote request links.">
+  <title>Developers and AI Agents: MCP Server and Data API | Omega Gradient</title>
+  <link rel="canonical" href="https://omegagradient.com/developers/">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" href="/omega-gradient-logo.png" type="image/png" sizes="400x400">
+  <link rel="alternate" type="application/atom+xml" title="Omega Gradient market data and guide updates" href="/feed.xml">
+  <link rel="service-desc" type="application/vnd.oai.openapi+json" href="/openapi.json">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Use Omega Gradient from an AI agent or a script">
+  <meta property="og:description" content="An MCP server, public GPU data as JSON, an OpenAPI description and prefilled quote request links.">
+  <meta property="og:url" content="https://omegagradient.com/developers/">
+  <meta property="og:image" content="https://omegagradient.com/og-image-omega-logo-globe-centered-20260628.png">
+  <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://omegagradient.com/og-image-omega-logo-globe-centered-20260628.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/clusters/reserved-clusters.css">
+  <style>
+    .prose pre { overflow-x: auto; padding: 18px 20px; border: 1px solid var(--line); background: var(--panel); color: var(--text); font: 400 13px/1.65 var(--mono); white-space: pre; tab-size: 2; }
+    .prose code { font: 400 0.92em var(--mono); color: var(--gold-bright); overflow-wrap: anywhere; }
+    .prose pre code { color: inherit; font-size: inherit; overflow-wrap: normal; }
+    .prose .table-wrap table { min-width: 620px; }
+    .prose td code { white-space: nowrap; }
+    @media print { .prose pre, .prose code { color: #111; background: #fff; border-color: #bbb; } }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://omegagradient.com/#organization",
+        "name": "Omega Gradient",
+        "url": "https://omegagradient.com/",
+        "logo": "https://omegagradient.com/omega-gradient-logo.png"
+      },
+      {
+        "@type": "TechArticle",
+        "@id": "https://omegagradient.com/developers/#article",
+        "headline": "Use Omega Gradient from an AI agent or a script",
+        "description": "How to reach Omega Gradient's reserved GPU capacity routes, GPU price index, on-demand listings and quote requests through MCP or plain HTTP.",
+        "datePublished": "2026-12-20",
+        "dateModified": "2026-12-20",
+        "author": { "@id": "https://omegagradient.com/#organization" },
+        "publisher": { "@id": "https://omegagradient.com/#organization" },
+        "mainEntityOfPage": "https://omegagradient.com/developers/"
+      },
+      {
+        "@type": "WebAPI",
+        "@id": "https://omegagradient.com/developers/#api",
+        "name": "Omega Gradient public data API",
+        "description": "Read-only GPU market data: reserved capacity routes, a daily GPU price index and on-demand listings. No account or key.",
+        "url": "https://omegagradient.com/developers/",
+        "documentation": "https://omegagradient.com/openapi.json",
+        "provider": { "@id": "https://omegagradient.com/#organization" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://omegagradient.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Developers and AI agents", "item": "https://omegagradient.com/developers/" }
+        ]
+      }
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="/site-chrome.css?v=20261112-growth-2">
+</head>
+<body>
+  <!-- SITE_HEADER_START -->
+<header class="og-site-header" data-og-site-header>
+  <div class="og-site-shell">
+    <a class="og-brand" href="/" aria-label="Omega Gradient home" data-og-area="header" data-og-link="home">
+      <img src="/omega-gradient-logo.png" alt="" width="28" height="28">
+      <span><b>Omega</b> <em>Gradient</em></span>
+    </a>
+    <button class="og-nav-toggle" type="button" aria-expanded="false" aria-controls="og-global-nav" aria-label="Open navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="og-global-nav" id="og-global-nav" aria-label="Primary navigation">
+      <a href="/clusters/" data-og-area="header" data-og-link="reserved">Reserved clusters</a>
+      <a href="/clusters/how-we-qualify.html" data-og-area="header" data-og-link="qualify">How we qualify</a>
+      <details class="og-nav-menu">
+          <summary>Guides<span aria-hidden="true">+</span></summary>
+          <div class="og-nav-panel">
+            <a href="/clusters/quote-comparator.html" data-og-area="header" data-og-link="compare_reserved_quotes">Compare reserved quotes</a>
+            <a href="/clusters/reserved-vs-on-demand.html" data-og-area="header" data-og-link="reserved_vs_on_demand">Reserved vs. on-demand</a>
+            <a href="/clusters/hopper-h100-h200.html" data-og-area="header" data-og-link="h100_h200">H100 &amp; H200</a>
+            <a href="/clusters/blackwell-b200-b300.html" data-og-area="header" data-og-link="b200_b300_gb300">B200, B300 &amp; GB300</a>
+            <a href="/clusters/vera-rubin-guide.html" data-og-area="header" data-og-link="vera_rubin">Vera Rubin</a>
+            <a href="/clusters/gpu-cluster-procurement-checklist.html" data-og-area="header" data-og-link="procurement_checklist">Procurement checklist</a>
+          </div>
+        </details>
+      <details class="og-nav-menu">
+          <summary>Market data<span aria-hidden="true">+</span></summary>
+          <div class="og-nav-panel">
+            <a href="/clusters/capacity-index.html" data-og-area="header" data-og-link="capacity_evidence_index">Capacity evidence index</a>
+            <a href="/research/reserved-gpu-market-report-2026-q3.html" data-og-area="header" data-og-link="reserved_market_report">Reserved market report</a>
+            <a href="/gpus/" data-og-area="header" data-og-link="gpu_price_index">GPU price index</a>
+            <a href="/gpus/availability.html" data-og-area="header" data-og-link="marketplace_snapshot">Marketplace snapshot</a>
+            <a href="/gpu-supplier-pricing.html" data-og-area="header" data-og-link="supplier_pricing_report">Supplier pricing report</a>
+          </div>
+        </details>
+      <a href="/compute.html" data-og-area="header" data-og-link="on-demand">On-demand marketplace</a>
+      <a class="og-nav-cta" href="/clusters/#request" data-og-area="header" data-og-link="request_capacity">Request capacity</a>
+    </nav>
+  </div>
+</header>
+<!-- SITE_HEADER_END -->
+  <main>
+    <div class="wrap breadcrumbs"><a href="/">Home</a><span>/</span>Developers and AI agents</div>
+    <article class="article-shell">
+      <header class="reading article-header">
+        <span class="eyebrow">Developers · AI agents</span>
+        <h1>Use Omega Gradient from an agent or a script.</h1>
+        <p class="article-lede">Our GPU market data is free to read without an account or a key. An AI assistant can use it as tools through MCP. Anything that speaks HTTP can read the same JSON. When someone is ready for a real quote, the assistant hands them a link to our request form with the requirement already filled in.</p>
+        <div class="article-meta"><span>Published December 20, 2026</span><span>MCP 2026-07-28</span><span>OpenAPI 3.1</span><span>No key required</span></div>
+      </header>
+      <div class="reading article-body">
+        <aside class="toc" aria-label="On this page"><strong>On this page</strong><a href="#mcp">Connect an AI assistant</a><a href="#tools">Tools</a><a href="#http">Read the data over HTTP</a><a href="#quote-link">Quote request links</a><a href="#reading">How to read the numbers</a><a href="#limits">Limits and contact</a></aside>
+        <div class="prose">
+          <h2 id="mcp">Connect an AI assistant</h2>
+          <p>Omega Gradient runs a Model Context Protocol server. Add it to any assistant that supports remote MCP servers and it can look up reserved capacity routes and GPU prices, compare two quotes, and prepare a quote request for you.</p>
+          <pre><code>https://omegagradient.com/mcp</code></pre>
+          <p>The transport is Streamable HTTP and there is no sign-in. Every tool is read-only.</p>
+          <ul>
+            <li><strong>Claude:</strong> Settings, then Connectors, then add a custom connector and paste the URL.</li>
+            <li><strong>Claude Code:</strong> <code>claude mcp add --transport http omega-gradient https://omegagradient.com/mcp</code></li>
+            <li><strong>Other clients:</strong> add a remote MCP server with the URL above. Most accept an entry like this one:</li>
+          </ul>
+          <pre><code>{
+  "mcpServers": {
+    "omega-gradient": { "url": "https://omegagradient.com/mcp" }
+  }
+}</code></pre>
+          <p>The server is stateless. It speaks protocol version 2026-07-28, and it also answers the <code>initialize</code> handshake of 2025-03-26, 2025-06-18 and 2025-11-25, so older clients work unchanged. A machine-readable description of the server is at <code>https://omegagradient.com/mcp/server-card</code>.</p>
+
+          <h2 id="tools">Tools</h2>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Tool</th><th>What it returns</th></tr></thead>
+              <tbody>
+                <tr><td><code>get_reserved_capacity_routes</code></td><td>Publicly documented ways to reserve a GPU cluster, by provider and platform: hardware, published scale, regions, network fabric, term and the provider pages behind each record. Filter by GPU model or region.</td></tr>
+                <tr><td><code>get_gpu_price_index</code></td><td>Public list prices in USD per GPU-hour by GPU family: median, minimum, maximum, number of providers and the 90-day change in the median.</td></tr>
+                <tr><td><code>compare_reserved_quotes</code></td><td>Two quotes you already have, side by side: full-term commitment, effective rate per GPU-hour including fees, cash due at signing, and where the two are not like for like. Costs you leave out are reported as unknown, never as zero. The same arithmetic as the <a href="/clusters/quote-comparator.html">quote comparator</a>.</td></tr>
+                <tr><td><code>search_on_demand_listings</code></td><td>GPU instances listed on the <a href="/compute.html">on-demand marketplace</a> right now, cheapest per GPU-hour first.</td></tr>
+                <tr><td><code>create_quote_brief</code></td><td>A link to our request form with a reserved-cluster requirement filled in. The tool sends nothing. See <a href="#quote-link">quote request links</a>.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Questions an assistant can now answer with our data: “Where can I reserve B300 capacity in Europe?”, “What does an H100 cost per hour on the public market, and which way is it moving?”, “Which of these two three-year quotes commits me to less?”, “Put together a request for 128 B300s in the US from Q2.”</p>
+
+          <h2 id="http">Read the data over HTTP</h2>
+          <p>The same data is plain JSON. The full description, with every field, is in <a href="/openapi.json"><code>/openapi.json</code></a> (OpenAPI 3.1).</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Request</th><th>What it is</th><th>Updated</th></tr></thead>
+              <tbody>
+                <tr><td><code>GET /data/public_reserved_capacity.json</code></td><td>Reserved GPU capacity index: one record per provider and GPU platform, with sources and review dates.</td><td>On a dated review cycle</td></tr>
+                <tr><td><code>GET /data/public_gpu_market.json</code></td><td>GPU price index by family and a per-region supply summary, with up to 90 days of daily medians.</td><td>Daily</td></tr>
+                <tr><td><code>GET /api/market/catalog</code></td><td>On-demand listings available now. Prices are US cents per hour for the whole instance. Call it from a server, not from a browser on another site.</td><td>Every few minutes</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <pre><code>curl -s https://omegagradient.com/data/public_gpu_market.json
+
+curl -s https://omegagradient.com/data/public_reserved_capacity.json</code></pre>
+          <p>The two files under <code>/data/</code> allow cross-origin requests and are published under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>: use them freely and credit Omega Gradient with a link to this site. Text summaries for language models are at <a href="/llms.txt"><code>/llms.txt</code></a> and <a href="/llms-full.txt"><code>/llms-full.txt</code></a>.</p>
+
+          <h2 id="quote-link">Quote request links</h2>
+          <p>A reserved cluster is quoted per deal, so the last step is always a person talking to us. An agent can still do the preparation. Build a link to the <a href="/clusters/#request">request form</a> with the requirement in the query string and give it to the person who will buy. They see the form filled in, check it, add their name, company and business email, and send it. Nothing reaches us until they do.</p>
+          <pre><code>https://omegagradient.com/clusters/?gpu_model=B300&amp;gpu_count=128&amp;term_months=36&amp;region=US+East&amp;start=Q2+2027&amp;workload=pretraining&amp;utm_source=agent&amp;utm_medium=api#request</code></pre>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Parameter</th><th>Value</th></tr></thead>
+              <tbody>
+                <tr><td><code>gpu_model</code></td><td><code>H100</code>, <code>H200</code>, <code>B200</code>, <code>B300</code>, <code>GB200 NVL72</code> or <code>GB300 NVL72</code></td></tr>
+                <tr><td><code>gpu_count</code></td><td>Number of GPUs, or a range such as <code>64-128</code></td></tr>
+                <tr><td><code>term_months</code></td><td>Committed term in months, 0 to 120</td></tr>
+                <tr><td><code>region</code></td><td>Preferred region, free text</td></tr>
+                <tr><td><code>start</code></td><td>Target start date or window, free text</td></tr>
+                <tr><td><code>workload</code></td><td><code>pretraining</code>, <code>finetuning</code>, <code>inference</code>, <code>hpc</code> or <code>mixed</code></td></tr>
+                <tr><td><code>notes</code></td><td>Anything else: interconnect, storage, security, budget, quotes already in hand. Up to 1,200 characters.</td></tr>
+                <tr><td><code>utm_source</code>, <code>utm_medium</code></td><td>Set <code>utm_source=agent</code> so we can tell agent-built requests apart. Letters, digits and hyphens only.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p><strong>Leave contact details out of the link.</strong> No names, email addresses or phone numbers: the form asks the person for those, and text in the link that looks like contact details is ignored. Through MCP, <code>create_quote_brief</code> builds this link for you and refuses contact details outright.</p>
+
+          <h2 id="reading">How to read the numbers</h2>
+          <ul>
+            <li><strong>Everything is a dated observation.</strong> Each response says when it was collected or reviewed. Quote that date with any figure.</li>
+            <li><strong>The price index is list prices.</strong> It is the median of what providers publish, per GPU-hour. Reserved contracts are negotiated per deal and usually differ.</li>
+            <li><strong>A capacity record is a route, not a stock count.</strong> It says a provider documents a way to reserve that platform. It does not say capacity is free today. Records carry <code>allocation_status</code> and a <code>review_due</code> date; treat a record past that date as stale.</li>
+            <li><strong>Quantities do not add up.</strong> Published scale from different providers cannot be summed into a market total.</li>
+            <li><strong>On-demand listings move.</strong> Confirm a price on the marketplace page before relying on it.</li>
+          </ul>
+
+          <h2 id="limits">Limits and contact</h2>
+          <p>There is no key and no sign-up. The MCP server allows about 120 requests a minute from one address and returns HTTP 429 beyond that. The JSON files are static, so fetch them as often as you need, though the price index only changes once a day. The MCP server logs which tool was called and the name the client reports, to see what is useful. It does not log tool arguments.</p>
+          <p>Found something wrong, or want a field we do not publish? Write to <a href="mailto:hello@omegagradient.com">hello@omegagradient.com</a>. For capacity itself, use the <a href="/clusters/#request">request form</a>.</p>
+        </div>
+      </div>
+    </article>
+  </main>
+  <!-- SITE_FOOTER_START -->
+<footer class="og-site-footer">
+  <div class="og-footer-shell">
+    <div class="og-footer-grid">
+      <div class="og-footer-col">
+        <h2>Reserved</h2>
+        <a href="/clusters/capacity-index.html" data-og-area="footer" data-og-link="reserved_capacity_evidence_index">Capacity evidence index</a>
+        <a href="/clusters/quote-comparator.html" data-og-area="footer" data-og-link="reserved_compare_reserved_quotes">Compare reserved quotes</a>
+        <a href="/clusters/" data-og-area="footer" data-og-link="reserved_reserved_clusters">Reserved clusters</a>
+        <a href="/clusters/how-we-qualify.html" data-og-area="footer" data-og-link="reserved_how_we_qualify">How we qualify</a>
+        <a href="/clusters/reserved-vs-on-demand.html" data-og-area="footer" data-og-link="reserved_reserved_vs_on_demand">Reserved vs. on-demand</a>
+        <a href="/clusters/#request" data-og-area="footer" data-og-link="reserved_request_capacity">Request capacity</a>
+      </div>
+      <div class="og-footer-col">
+        <h2>Guides</h2>
+        <a href="/clusters/hopper-h100-h200.html" data-og-area="footer" data-og-link="guides_h100_h200">H100 &amp; H200</a>
+        <a href="/clusters/blackwell-b200-b300.html" data-og-area="footer" data-og-link="guides_b200_b300_gb300">B200, B300 &amp; GB300</a>
+        <a href="/clusters/vera-rubin-guide.html" data-og-area="footer" data-og-link="guides_vera_rubin">Vera Rubin</a>
+        <a href="/clusters/gpu-cluster-procurement-checklist.html" data-og-area="footer" data-og-link="guides_procurement_checklist">Procurement checklist</a>
+      </div>
+      <div class="og-footer-col">
+        <h2>Market data</h2>
+        <a href="/research/reserved-gpu-market-report-2026-q3.html" data-og-area="footer" data-og-link="data_reserved_market_report">Reserved market report</a>
+        <a href="/gpus/" data-og-area="footer" data-og-link="data_gpu_price_index">GPU price index</a>
+        <a href="/gpus/availability.html" data-og-area="footer" data-og-link="data_marketplace_snapshot">Marketplace snapshot</a>
+        <a href="/gpu-supplier-pricing.html" data-og-area="footer" data-og-link="data_supplier_pricing_report">Supplier pricing report</a>
+        <a href="/#market" data-og-area="footer" data-og-link="data_public_market_feed">Public market feed</a>
+      </div>
+      <div class="og-footer-col">
+        <h2>Deploy &amp; supply</h2>
+        <a href="/compute.html" data-og-area="footer" data-og-link="deploy_on_demand_marketplace">On-demand marketplace</a>
+        <a href="/console.html" data-og-area="footer" data-og-link="deploy_console">Console</a>
+        <a href="/supply.html" data-og-area="footer" data-og-link="deploy_list_capacity">List capacity</a>
+        <a href="mailto:hello@omegagradient.com" data-og-area="footer" data-og-link="deploy_hello_omegagradient_com">hello@omegagradient.com</a>
+      </div>
+    </div>
+    <nav class="og-company-links" aria-label="Company and support">
+      <a href="/about.html" data-og-area="footer" data-og-link="about">About Omega Gradient</a>
+      <a href="/support.html" data-og-area="footer" data-og-link="support">Support &amp; billing questions</a>
+      <span>Omega Gradient LLC · Founded by Tausif Ahmed</span>
+    </nav>
+    <div class="og-footer-wordmark" data-og-footer-wordmark aria-hidden="true">
+      <span class="og-footer-wordmark-outline"><b>OMEGA</b> <em>GRADIENT</em></span>
+      <span class="og-footer-wordmark-fill" data-og-footer-wordmark-fill><b>OMEGA</b> <em>GRADIENT</em></span>
+    </div>
+    <div class="og-footer-legal">© <span data-og-year>2026</span> Omega Gradient · Provider identities and private supply evidence remain confidential until qualification.</div>
+  </div>
+</footer>
+<!-- SITE_FOOTER_END -->
+  <script src="/site-chrome.js?v=20261112-growth-2" defer></script>
+</body>
+</html>

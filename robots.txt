@@ -2,6 +2,7 @@
 # Reserved cluster intelligence: https://omegagradient.com/clusters/
 # Dated pricing snapshots: https://omegagradient.com/gpus/ and https://omegagradient.com/data/public_gpu_market.json
 # Machine-readable overview: https://omegagradient.com/llms.txt (index) and https://omegagradient.com/llms-full.txt (full text)
+# Developers and AI agents: https://omegagradient.com/developers/ (MCP server: https://omegagradient.com/mcp, OpenAPI: https://omegagradient.com/openapi.json)
 # Update feed: https://omegagradient.com/feed.xml
 # Every crawler, including AI search and answer-engine bots, may fetch every public page.
 
