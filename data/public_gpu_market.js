@@ -1,44 +1,44 @@
 window.OMEGA_GPU_MARKET = {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-23T17:02:48.302Z",
-  "inventory_generated_at": "2026-12-23T17:02:17.216Z",
-  "pricing_generated_at": "2026-12-23T17:02:47.750Z",
+  "generated_at": "2026-12-24T17:02:51.124Z",
+  "inventory_generated_at": "2026-12-24T17:02:20.839Z",
+  "pricing_generated_at": "2026-12-24T17:02:50.521Z",
   "observation_window": {
     "oldest": "2026-11-02T00:00:00.000Z",
-    "newest": "2026-12-23T17:02:17.216Z",
-    "datedRows": 310,
+    "newest": "2026-12-24T17:02:20.839Z",
+    "datedRows": 303,
     "undatedRows": 0
   },
-  "freshness_label": "Collected 2026-12-23; see source observation dates",
+  "freshness_label": "Collected 2026-12-24; see source observation dates",
   "disclosure": "Dated public-market observations, not reservable allocation. Regional counts are distinct providers with explicitly located records; broad continental records are not assigned to individual countries. Provider identities and source evidence are available in the supplier pricing report.",
   "source_count_summary": {
     "registry_supplier_count": 224,
-    "public_price_sources": 310,
-    "supply_source_gpu_pairs": 46,
+    "public_price_sources": 303,
+    "supply_source_gpu_pairs": 47,
     "quarantined_price_sources": 11,
     "tracked_gpu_families": 8
   },
   "price_sanity_status": "11 candidate price row(s) quarantined before public display",
   "history_window": {
     "days": 90,
-    "start": "2026-09-25",
-    "end": "2026-12-23",
+    "start": "2026-09-26",
+    "end": "2026-12-24",
     "method": "One point per UTC day: the median of provider-average USD/GPU-hour rates from that day's last inventory snapshot, using the same confidence, availability and sanity rules as the published averages. Days without a collected snapshot are omitted."
   },
   "gpu_market": [
     {
       "gpu_family": "H100",
-      "average_price_per_gpu_hour": 3.0624,
-      "median_price_per_gpu_hour": 2.8967,
+      "average_price_per_gpu_hour": 2.9935,
+      "median_price_per_gpu_hour": 2.64,
       "min_price_per_gpu_hour": 1.68,
       "max_price_per_gpu_hour": 5.49,
       "supply_source_count": 7,
-      "price_source_count": 27,
+      "price_source_count": 28,
       "availability_mix": [
         {
           "key": "on_demand_live",
           "label": "Live",
-          "count": 21
+          "count": 22
         },
         {
           "key": "on_demand_listed",
@@ -65,9 +65,9 @@ window.OMEGA_GPU_MARKET = {
         "Japan"
       ],
       "observation_window": {
-        "oldest": "2026-12-23T17:02:17.216Z",
-        "newest": "2026-12-23T17:02:17.216Z",
-        "datedRows": 27,
+        "oldest": "2026-12-24T17:02:20.839Z",
+        "newest": "2026-12-24T17:02:20.839Z",
+        "datedRows": 28,
         "undatedRows": 0
       },
       "deployment_models": [
@@ -76,10 +76,6 @@ window.OMEGA_GPU_MARKET = {
         "Reserved blocks"
       ],
       "history": [
-        [
-          "2026-09-25",
-          2.585
-        ],
         [
           "2026-09-26",
           2.4619
@@ -423,22 +419,26 @@ window.OMEGA_GPU_MARKET = {
         [
           "2026-12-23",
           2.8967
+        ],
+        [
+          "2026-12-24",
+          2.64
         ]
       ]
     },
     {
       "gpu_family": "H200",
-      "average_price_per_gpu_hour": 3.2042,
+      "average_price_per_gpu_hour": 3.2,
       "median_price_per_gpu_hour": 2.99,
       "min_price_per_gpu_hour": 2.6,
-      "max_price_per_gpu_hour": 6.4733,
+      "max_price_per_gpu_hour": 5.2642,
       "supply_source_count": 3,
-      "price_source_count": 61,
+      "price_source_count": 60,
       "availability_mix": [
         {
           "key": "on_demand_live",
           "label": "Live",
-          "count": 60
+          "count": 59
         },
         {
           "key": "on_demand_listed",
@@ -453,7 +453,7 @@ window.OMEGA_GPU_MARKET = {
         {
           "key": "mentioned_only",
           "label": "Mentioned",
-          "count": 34
+          "count": 35
         }
       ],
       "regions": [
@@ -462,12 +462,12 @@ window.OMEGA_GPU_MARKET = {
         "Europe",
         "India",
         "Japan",
-        "Canada, CA"
+        "Louisiana, US"
       ],
       "observation_window": {
-        "oldest": "2026-12-23T17:02:17.216Z",
-        "newest": "2026-12-23T17:02:17.216Z",
-        "datedRows": 61,
+        "oldest": "2026-12-24T17:02:20.839Z",
+        "newest": "2026-12-24T17:02:20.839Z",
+        "datedRows": 60,
         "undatedRows": 0
       },
       "deployment_models": [
@@ -476,10 +476,6 @@ window.OMEGA_GPU_MARKET = {
         "Reserved blocks"
       ],
       "history": [
-        [
-          "2026-09-25",
-          3.99
-        ],
         [
           "2026-09-26",
           3.99
@@ -823,22 +819,26 @@ window.OMEGA_GPU_MARKET = {
         [
           "2026-12-23",
           2.99
+        ],
+        [
+          "2026-12-24",
+          2.99
         ]
       ]
     },
     {
       "gpu_family": "B200",
-      "average_price_per_gpu_hour": 8.0008,
-      "median_price_per_gpu_hour": 8.0008,
-      "min_price_per_gpu_hour": 7.5012,
-      "max_price_per_gpu_hour": 9.6903,
+      "average_price_per_gpu_hour": 7.98,
+      "median_price_per_gpu_hour": 7.98,
+      "min_price_per_gpu_hour": 7.5005,
+      "max_price_per_gpu_hour": 9.0653,
       "supply_source_count": 1,
-      "price_source_count": 20,
+      "price_source_count": 23,
       "availability_mix": [
         {
           "key": "on_demand_live",
           "label": "Live",
-          "count": 21
+          "count": 24
         },
         {
           "key": "on_demand_listed",
@@ -865,9 +865,9 @@ window.OMEGA_GPU_MARKET = {
         "California, US"
       ],
       "observation_window": {
-        "oldest": "2026-12-23T17:02:17.216Z",
-        "newest": "2026-12-23T17:02:17.216Z",
-        "datedRows": 20,
+        "oldest": "2026-12-24T17:02:20.839Z",
+        "newest": "2026-12-24T17:02:20.839Z",
+        "datedRows": 23,
         "undatedRows": 0
       },
       "deployment_models": [
@@ -876,10 +876,6 @@ window.OMEGA_GPU_MARKET = {
         "Reserved clusters"
       ],
       "history": [
-        [
-          "2026-09-25",
-          6.4338
-        ],
         [
           "2026-09-26",
           4.8711
@@ -1191,22 +1187,26 @@ window.OMEGA_GPU_MARKET = {
         [
           "2026-12-23",
           8.0008
+        ],
+        [
+          "2026-12-24",
+          7.98
         ]
       ]
     },
     {
       "gpu_family": "B300",
-      "average_price_per_gpu_hour": 10.5887,
+      "average_price_per_gpu_hour": 10.493,
       "median_price_per_gpu_hour": 9.5,
       "min_price_per_gpu_hour": 5.89,
       "max_price_per_gpu_hour": 17.802,
       "supply_source_count": 11,
-      "price_source_count": 33,
+      "price_source_count": 36,
       "availability_mix": [
         {
           "key": "on_demand_live",
           "label": "Live",
-          "count": 23
+          "count": 26
         },
         {
           "key": "on_demand_listed",
@@ -1221,7 +1221,7 @@ window.OMEGA_GPU_MARKET = {
         {
           "key": "mentioned_only",
           "label": "Mentioned",
-          "count": 25
+          "count": 26
         }
       ],
       "regions": [
@@ -1230,12 +1230,12 @@ window.OMEGA_GPU_MARKET = {
         "US West",
         "Europe",
         "India",
-        "Washington, US"
+        "Brazil, BR"
       ],
       "observation_window": {
         "oldest": "2026-11-02T00:00:00.000Z",
-        "newest": "2026-12-23T17:02:17.216Z",
-        "datedRows": 33,
+        "newest": "2026-12-24T17:02:20.839Z",
+        "datedRows": 36,
         "undatedRows": 0
       },
       "deployment_models": [
@@ -1244,10 +1244,6 @@ window.OMEGA_GPU_MARKET = {
         "High-density deployments"
       ],
       "history": [
-        [
-          "2026-09-25",
-          7.85
-        ],
         [
           "2026-09-26",
           7.4746
@@ -1591,18 +1587,27 @@ window.OMEGA_GPU_MARKET = {
         [
           "2026-12-23",
           9.5
+        ],
+        [
+          "2026-12-24",
+          9.5
         ]
       ]
     },
     {
       "gpu_family": "GB300",
-      "average_price_per_gpu_hour": 17.71,
-      "median_price_per_gpu_hour": 17.71,
-      "min_price_per_gpu_hour": 17.42,
+      "average_price_per_gpu_hour": 15.0576,
+      "median_price_per_gpu_hour": 17.42,
+      "min_price_per_gpu_hour": 9.7528,
       "max_price_per_gpu_hour": 18,
-      "supply_source_count": 2,
-      "price_source_count": 2,
+      "supply_source_count": 3,
+      "price_source_count": 3,
       "availability_mix": [
+        {
+          "key": "on_demand_live",
+          "label": "Live",
+          "count": 1
+        },
         {
           "key": "on_demand_listed",
           "label": "Listed",
@@ -1622,12 +1627,13 @@ window.OMEGA_GPU_MARKET = {
       "regions": [
         "US",
         "United States",
-        "Europe"
+        "Europe",
+        "Italy, IT"
       ],
       "observation_window": {
         "oldest": "2026-11-02T00:00:00.000Z",
-        "newest": "2026-12-22T00:00:00.000Z",
-        "datedRows": 2,
+        "newest": "2026-12-24T17:02:20.839Z",
+        "datedRows": 3,
         "undatedRows": 0
       },
       "deployment_models": [
@@ -1839,22 +1845,26 @@ window.OMEGA_GPU_MARKET = {
         [
           "2026-12-23",
           17.71
+        ],
+        [
+          "2026-12-24",
+          17.42
         ]
       ]
     },
     {
       "gpu_family": "A100",
-      "average_price_per_gpu_hour": 1.7985,
+      "average_price_per_gpu_hour": 1.7947,
       "median_price_per_gpu_hour": 1.275,
-      "min_price_per_gpu_hour": 0.5215,
+      "min_price_per_gpu_hour": 0.4978,
       "max_price_per_gpu_hour": 5.04,
       "supply_source_count": 6,
-      "price_source_count": 64,
+      "price_source_count": 62,
       "availability_mix": [
         {
           "key": "on_demand_live",
           "label": "Live",
-          "count": 60
+          "count": 58
         },
         {
           "key": "on_demand_listed",
@@ -1881,9 +1891,9 @@ window.OMEGA_GPU_MARKET = {
         "UK"
       ],
       "observation_window": {
-        "oldest": "2026-12-23T17:02:17.216Z",
-        "newest": "2026-12-23T17:02:17.216Z",
-        "datedRows": 64,
+        "oldest": "2026-12-24T17:02:20.839Z",
+        "newest": "2026-12-24T17:02:20.839Z",
+        "datedRows": 62,
         "undatedRows": 0
       },
       "deployment_models": [
@@ -1892,10 +1902,6 @@ window.OMEGA_GPU_MARKET = {
         "Flexible on-demand"
       ],
       "history": [
-        [
-          "2026-09-25",
-          1.7475
-        ],
         [
           "2026-09-26",
           1.7475
@@ -2239,22 +2245,26 @@ window.OMEGA_GPU_MARKET = {
         [
           "2026-12-23",
           1.275
+        ],
+        [
+          "2026-12-24",
+          1.275
         ]
       ]
     },
     {
       "gpu_family": "L40S",
-      "average_price_per_gpu_hour": 1.4126,
+      "average_price_per_gpu_hour": 1.3993,
       "median_price_per_gpu_hour": 0.89,
-      "min_price_per_gpu_hour": 0.603,
+      "min_price_per_gpu_hour": 0.6015,
       "max_price_per_gpu_hour": 3.51,
       "supply_source_count": 5,
-      "price_source_count": 22,
+      "price_source_count": 12,
       "availability_mix": [
         {
           "key": "on_demand_live",
           "label": "Live",
-          "count": 17
+          "count": 7
         },
         {
           "key": "on_demand_listed",
@@ -2270,15 +2280,15 @@ window.OMEGA_GPU_MARKET = {
       "regions": [
         "India",
         "US",
+        "Japan, JP",
         "Spain, ES",
-        "Taiwan, TW",
-        "Virginia, US",
-        "Romania, RO"
+        "Romania, RO",
+        "Taiwan, TW"
       ],
       "observation_window": {
-        "oldest": "2026-12-23T17:02:17.216Z",
-        "newest": "2026-12-23T17:02:17.216Z",
-        "datedRows": 22,
+        "oldest": "2026-12-24T17:02:20.839Z",
+        "newest": "2026-12-24T17:02:20.839Z",
+        "datedRows": 12,
         "undatedRows": 0
       },
       "deployment_models": [
@@ -2287,10 +2297,6 @@ window.OMEGA_GPU_MARKET = {
         "Rendering-adjacent workloads"
       ],
       "history": [
-        [
-          "2026-09-25",
-          1.725
-        ],
         [
           "2026-09-26",
           2.25
@@ -2634,22 +2640,26 @@ window.OMEGA_GPU_MARKET = {
         [
           "2026-12-23",
           0.89
+        ],
+        [
+          "2026-12-24",
+          0.89
         ]
       ]
     },
     {
       "gpu_family": "RTX 5090",
-      "average_price_per_gpu_hour": 0.6993,
-      "median_price_per_gpu_hour": 0.6993,
-      "min_price_per_gpu_hour": 0.401,
-      "max_price_per_gpu_hour": 1.0831,
+      "average_price_per_gpu_hour": 0.7143,
+      "median_price_per_gpu_hour": 0.7143,
+      "min_price_per_gpu_hour": 0.4477,
+      "max_price_per_gpu_hour": 1.2696,
       "supply_source_count": 2,
-      "price_source_count": 61,
+      "price_source_count": 59,
       "availability_mix": [
         {
           "key": "on_demand_live",
           "label": "Live",
-          "count": 60
+          "count": 58
         },
         {
           "key": "on_demand_listed",
@@ -2663,17 +2673,17 @@ window.OMEGA_GPU_MARKET = {
         }
       ],
       "regions": [
-        "China, CN",
-        "South Korea, KR",
         "Vietnam, VN",
+        "South Korea, KR",
+        "China, CN",
         "Taiwan, TW",
-        "Hungary, HU",
-        "Israel, IL"
+        "Pennsylvania, US",
+        "Texas, US"
       ],
       "observation_window": {
-        "oldest": "2026-12-23T17:02:17.216Z",
-        "newest": "2026-12-23T17:02:17.216Z",
-        "datedRows": 61,
+        "oldest": "2026-12-24T17:02:20.839Z",
+        "newest": "2026-12-24T17:02:20.839Z",
+        "datedRows": 59,
         "undatedRows": 0
       },
       "deployment_models": [
@@ -2690,27 +2700,25 @@ window.OMEGA_GPU_MARKET = {
       "label": "US East",
       "gpus": [
         "H100",
-        "H200",
         "A100",
-        "L40S",
         "RTX 5090"
       ],
       "availability_mix": [
         {
           "key": "on_demand_live",
           "label": "Live",
-          "count": 8
+          "count": 5
         }
       ],
       "supply_source_count": 1,
-      "source_record_count": 8,
+      "source_record_count": 5,
       "observation_window": {
-        "oldest": "2026-12-23T17:02:17.216Z",
-        "newest": "2026-12-23T17:02:17.216Z",
-        "datedRows": 8,
+        "oldest": "2026-12-24T17:02:20.839Z",
+        "newest": "2026-12-24T17:02:20.839Z",
+        "datedRows": 5,
         "undatedRows": 0
       },
-      "live_or_listed_supply_sources": 8,
+      "live_or_listed_supply_sources": 5,
       "reserved_supply_sources": 0,
       "channel_summary": "Live or listed on-demand supply sources"
     },
@@ -2718,7 +2726,6 @@ window.OMEGA_GPU_MARKET = {
       "id": "us-central",
       "label": "US Central",
       "gpus": [
-        "H100",
         "H200",
         "B200",
         "B300",
@@ -2728,7 +2735,7 @@ window.OMEGA_GPU_MARKET = {
         {
           "key": "on_demand_live",
           "label": "Live",
-          "count": 17
+          "count": 12
         },
         {
           "key": "reserved_capacity",
@@ -2737,14 +2744,14 @@ window.OMEGA_GPU_MARKET = {
         }
       ],
       "supply_source_count": 2,
-      "source_record_count": 18,
+      "source_record_count": 13,
       "observation_window": {
-        "oldest": "2026-12-23T17:02:17.216Z",
-        "newest": "2026-12-23T17:02:17.216Z",
-        "datedRows": 18,
+        "oldest": "2026-12-24T17:02:20.839Z",
+        "newest": "2026-12-24T17:02:20.839Z",
+        "datedRows": 13,
         "undatedRows": 0
       },
-      "live_or_listed_supply_sources": 17,
+      "live_or_listed_supply_sources": 12,
       "reserved_supply_sources": 1,
       "channel_summary": "Live on-demand supply sources plus reserved capacity"
     },
@@ -2763,7 +2770,7 @@ window.OMEGA_GPU_MARKET = {
         {
           "key": "on_demand_live",
           "label": "Live",
-          "count": 22
+          "count": 26
         },
         {
           "key": "reserved_capacity",
@@ -2772,42 +2779,33 @@ window.OMEGA_GPU_MARKET = {
         }
       ],
       "supply_source_count": 2,
-      "source_record_count": 26,
+      "source_record_count": 30,
       "observation_window": {
-        "oldest": "2026-12-23T17:02:17.216Z",
-        "newest": "2026-12-23T17:02:17.216Z",
-        "datedRows": 26,
+        "oldest": "2026-12-24T17:02:20.839Z",
+        "newest": "2026-12-24T17:02:20.839Z",
+        "datedRows": 30,
         "undatedRows": 0
       },
-      "live_or_listed_supply_sources": 22,
+      "live_or_listed_supply_sources": 26,
       "reserved_supply_sources": 4,
       "channel_summary": "Live on-demand supply sources plus reserved capacity"
     },
     {
       "id": "canada",
       "label": "Canada",
-      "gpus": [
-        "H200",
-        "B300"
-      ],
-      "availability_mix": [
-        {
-          "key": "on_demand_live",
-          "label": "Live",
-          "count": 4
-        }
-      ],
-      "supply_source_count": 1,
-      "source_record_count": 4,
+      "gpus": [],
+      "availability_mix": [],
+      "supply_source_count": 0,
+      "source_record_count": 0,
       "observation_window": {
-        "oldest": "2026-12-23T17:02:17.216Z",
-        "newest": "2026-12-23T17:02:17.216Z",
-        "datedRows": 4,
+        "oldest": null,
+        "newest": null,
+        "datedRows": 0,
         "undatedRows": 0
       },
-      "live_or_listed_supply_sources": 4,
+      "live_or_listed_supply_sources": 0,
       "reserved_supply_sources": 0,
-      "channel_summary": "Live or listed on-demand supply sources"
+      "channel_summary": "No current public supply source"
     },
     {
       "id": "brazil",
@@ -2820,7 +2818,7 @@ window.OMEGA_GPU_MARKET = {
         {
           "key": "on_demand_live",
           "label": "Live",
-          "count": 3
+          "count": 6
         },
         {
           "key": "mentioned_only",
@@ -2829,14 +2827,14 @@ window.OMEGA_GPU_MARKET = {
         }
       ],
       "supply_source_count": 3,
-      "source_record_count": 5,
+      "source_record_count": 8,
       "observation_window": {
-        "oldest": "2026-12-23T17:02:17.216Z",
-        "newest": "2026-12-23T17:02:17.216Z",
-        "datedRows": 5,
+        "oldest": "2026-12-24T17:02:20.839Z",
+        "newest": "2026-12-24T17:02:20.839Z",
+        "datedRows": 8,
         "undatedRows": 0
       },
-      "live_or_listed_supply_sources": 3,
+      "live_or_listed_supply_sources": 6,
       "reserved_supply_sources": 0,
       "channel_summary": "Live or listed on-demand supply sources"
     },
@@ -2845,13 +2843,14 @@ window.OMEGA_GPU_MARKET = {
       "label": "UK",
       "gpus": [
         "H200",
-        "A100"
+        "A100",
+        "RTX 5090"
       ],
       "availability_mix": [
         {
           "key": "on_demand_live",
           "label": "Live",
-          "count": 3
+          "count": 6
         },
         {
           "key": "mentioned_only",
@@ -2860,14 +2859,14 @@ window.OMEGA_GPU_MARKET = {
         }
       ],
       "supply_source_count": 2,
-      "source_record_count": 4,
+      "source_record_count": 7,
       "observation_window": {
-        "oldest": "2026-12-23T17:02:17.216Z",
-        "newest": "2026-12-23T17:02:17.216Z",
-        "datedRows": 4,
+        "oldest": "2026-12-24T17:02:20.839Z",
+        "newest": "2026-12-24T17:02:20.839Z",
+        "datedRows": 7,
         "undatedRows": 0
       },
-      "live_or_listed_supply_sources": 3,
+      "live_or_listed_supply_sources": 6,
       "reserved_supply_sources": 0,
       "channel_summary": "Live or listed on-demand supply sources"
     },
@@ -2877,25 +2876,24 @@ window.OMEGA_GPU_MARKET = {
       "gpus": [
         "H200",
         "A100",
-        "L40S",
         "RTX 5090"
       ],
       "availability_mix": [
         {
           "key": "on_demand_live",
           "label": "Live",
-          "count": 6
+          "count": 5
         }
       ],
       "supply_source_count": 1,
-      "source_record_count": 6,
+      "source_record_count": 5,
       "observation_window": {
-        "oldest": "2026-12-23T17:02:17.216Z",
-        "newest": "2026-12-23T17:02:17.216Z",
-        "datedRows": 6,
+        "oldest": "2026-12-24T17:02:20.839Z",
+        "newest": "2026-12-24T17:02:20.839Z",
+        "datedRows": 5,
         "undatedRows": 0
       },
-      "live_or_listed_supply_sources": 6,
+      "live_or_listed_supply_sources": 5,
       "reserved_supply_sources": 0,
       "channel_summary": "Live or listed on-demand supply sources"
     },
@@ -2910,18 +2908,18 @@ window.OMEGA_GPU_MARKET = {
         {
           "key": "on_demand_live",
           "label": "Live",
-          "count": 5
+          "count": 3
         }
       ],
       "supply_source_count": 1,
-      "source_record_count": 5,
+      "source_record_count": 3,
       "observation_window": {
-        "oldest": "2026-12-23T17:02:17.216Z",
-        "newest": "2026-12-23T17:02:17.216Z",
-        "datedRows": 5,
+        "oldest": "2026-12-24T17:02:20.839Z",
+        "newest": "2026-12-24T17:02:20.839Z",
+        "datedRows": 3,
         "undatedRows": 0
       },
-      "live_or_listed_supply_sources": 5,
+      "live_or_listed_supply_sources": 3,
       "reserved_supply_sources": 0,
       "channel_summary": "Live or listed on-demand supply sources"
     },
@@ -2930,25 +2928,24 @@ window.OMEGA_GPU_MARKET = {
       "label": "Nordics",
       "gpus": [
         "A100",
-        "L40S",
         "RTX 5090"
       ],
       "availability_mix": [
         {
           "key": "on_demand_live",
           "label": "Live",
-          "count": 12
+          "count": 3
         }
       ],
       "supply_source_count": 1,
-      "source_record_count": 12,
+      "source_record_count": 3,
       "observation_window": {
-        "oldest": "2026-12-23T17:02:17.216Z",
-        "newest": "2026-12-23T17:02:17.216Z",
-        "datedRows": 12,
+        "oldest": "2026-12-24T17:02:20.839Z",
+        "newest": "2026-12-24T17:02:20.839Z",
+        "datedRows": 3,
         "undatedRows": 0
       },
-      "live_or_listed_supply_sources": 12,
+      "live_or_listed_supply_sources": 3,
       "reserved_supply_sources": 0,
       "channel_summary": "Live or listed on-demand supply sources"
     },
@@ -2958,13 +2955,14 @@ window.OMEGA_GPU_MARKET = {
       "gpus": [
         "H100",
         "H200",
-        "L40S"
+        "L40S",
+        "RTX 5090"
       ],
       "availability_mix": [
         {
           "key": "on_demand_live",
           "label": "Live",
-          "count": 2
+          "count": 4
         },
         {
           "key": "mentioned_only",
@@ -2973,14 +2971,14 @@ window.OMEGA_GPU_MARKET = {
         }
       ],
       "supply_source_count": 3,
-      "source_record_count": 4,
+      "source_record_count": 6,
       "observation_window": {
-        "oldest": "2026-12-23T17:02:17.216Z",
-        "newest": "2026-12-23T17:02:17.216Z",
-        "datedRows": 4,
+        "oldest": "2026-12-24T17:02:20.839Z",
+        "newest": "2026-12-24T17:02:20.839Z",
+        "datedRows": 6,
         "undatedRows": 0
       },
-      "live_or_listed_supply_sources": 2,
+      "live_or_listed_supply_sources": 4,
       "reserved_supply_sources": 0,
       "channel_summary": "Live or listed on-demand supply sources"
     },
@@ -3005,25 +3003,24 @@ window.OMEGA_GPU_MARKET = {
       "id": "singapore",
       "label": "Singapore",
       "gpus": [
-        "A100",
-        "RTX 5090"
+        "A100"
       ],
       "availability_mix": [
         {
           "key": "on_demand_live",
           "label": "Live",
-          "count": 2
+          "count": 1
         }
       ],
       "supply_source_count": 1,
-      "source_record_count": 2,
+      "source_record_count": 1,
       "observation_window": {
-        "oldest": "2026-12-23T17:02:17.216Z",
-        "newest": "2026-12-23T17:02:17.216Z",
-        "datedRows": 2,
+        "oldest": "2026-12-24T17:02:20.839Z",
+        "newest": "2026-12-24T17:02:20.839Z",
+        "datedRows": 1,
         "undatedRows": 0
       },
-      "live_or_listed_supply_sources": 2,
+      "live_or_listed_supply_sources": 1,
       "reserved_supply_sources": 0,
       "channel_summary": "Live or listed on-demand supply sources"
     },
@@ -3042,7 +3039,7 @@ window.OMEGA_GPU_MARKET = {
         {
           "key": "on_demand_live",
           "label": "Live",
-          "count": 3
+          "count": 5
         },
         {
           "key": "reserved_capacity",
@@ -3056,14 +3053,14 @@ window.OMEGA_GPU_MARKET = {
         }
       ],
       "supply_source_count": 3,
-      "source_record_count": 10,
+      "source_record_count": 12,
       "observation_window": {
-        "oldest": "2026-12-23T17:02:17.216Z",
-        "newest": "2026-12-23T17:02:17.216Z",
-        "datedRows": 10,
+        "oldest": "2026-12-24T17:02:20.839Z",
+        "newest": "2026-12-24T17:02:20.839Z",
+        "datedRows": 12,
         "undatedRows": 0
       },
-      "live_or_listed_supply_sources": 3,
+      "live_or_listed_supply_sources": 5,
       "reserved_supply_sources": 1,
       "channel_summary": "Live on-demand supply sources plus reserved capacity"
     },
@@ -3109,13 +3106,14 @@ window.OMEGA_GPU_MARKET = {
         "H200",
         "B200",
         "A100",
+        "L40S",
         "RTX 5090"
       ],
       "availability_mix": [
         {
           "key": "on_demand_live",
           "label": "Live",
-          "count": 9
+          "count": 16
         },
         {
           "key": "mentioned_only",
@@ -3124,14 +3122,14 @@ window.OMEGA_GPU_MARKET = {
         }
       ],
       "supply_source_count": 3,
-      "source_record_count": 14,
+      "source_record_count": 21,
       "observation_window": {
-        "oldest": "2026-12-23T17:02:17.216Z",
-        "newest": "2026-12-23T17:02:17.216Z",
-        "datedRows": 14,
+        "oldest": "2026-12-24T17:02:20.839Z",
+        "newest": "2026-12-24T17:02:20.839Z",
+        "datedRows": 21,
         "undatedRows": 0
       },
-      "live_or_listed_supply_sources": 9,
+      "live_or_listed_supply_sources": 16,
       "reserved_supply_sources": 0,
       "channel_summary": "Live or listed on-demand supply sources"
     },
@@ -3166,18 +3164,18 @@ window.OMEGA_GPU_MARKET = {
         {
           "key": "on_demand_live",
           "label": "Live",
-          "count": 15
+          "count": 8
         }
       ],
       "supply_source_count": 1,
-      "source_record_count": 15,
+      "source_record_count": 8,
       "observation_window": {
-        "oldest": "2026-12-23T17:02:17.216Z",
-        "newest": "2026-12-23T17:02:17.216Z",
-        "datedRows": 15,
+        "oldest": "2026-12-24T17:02:20.839Z",
+        "newest": "2026-12-24T17:02:20.839Z",
+        "datedRows": 8,
         "undatedRows": 0
       },
-      "live_or_listed_supply_sources": 15,
+      "live_or_listed_supply_sources": 8,
       "reserved_supply_sources": 0,
       "channel_summary": "Live or listed on-demand supply sources"
     },
@@ -3185,24 +3183,25 @@ window.OMEGA_GPU_MARKET = {
       "id": "australia",
       "label": "Australia",
       "gpus": [
-        "H100"
+        "H200",
+        "RTX 5090"
       ],
       "availability_mix": [
         {
           "key": "on_demand_live",
           "label": "Live",
-          "count": 1
+          "count": 2
         }
       ],
       "supply_source_count": 1,
-      "source_record_count": 1,
+      "source_record_count": 2,
       "observation_window": {
-        "oldest": "2026-12-23T17:02:17.216Z",
-        "newest": "2026-12-23T17:02:17.216Z",
-        "datedRows": 1,
+        "oldest": "2026-12-24T17:02:20.839Z",
+        "newest": "2026-12-24T17:02:20.839Z",
+        "datedRows": 2,
         "undatedRows": 0
       },
-      "live_or_listed_supply_sources": 1,
+      "live_or_listed_supply_sources": 2,
       "reserved_supply_sources": 0,
       "channel_summary": "Live or listed on-demand supply sources"
     }
