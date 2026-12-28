@@ -1,44 +1,44 @@
 {
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-27T17:02:52.957Z",
-  "inventory_generated_at": "2026-12-27T17:02:18.871Z",
-  "pricing_generated_at": "2026-12-27T17:02:52.358Z",
+  "generated_at": "2026-12-28T17:04:26.773Z",
+  "inventory_generated_at": "2026-12-28T17:02:58.181Z",
+  "pricing_generated_at": "2026-12-28T17:04:20.607Z",
   "observation_window": {
     "oldest": "2026-11-02T00:00:00.000Z",
-    "newest": "2026-12-27T17:02:18.871Z",
-    "datedRows": 300,
+    "newest": "2026-12-28T17:02:58.181Z",
+    "datedRows": 302,
     "undatedRows": 0
   },
-  "freshness_label": "Collected 2026-12-27; see source observation dates",
+  "freshness_label": "Collected 2026-12-28; see source observation dates",
   "disclosure": "Dated public-market observations, not reservable allocation. Regional counts are distinct providers with explicitly located records; broad continental records are not assigned to individual countries. Provider identities and source evidence are available in the supplier pricing report.",
   "source_count_summary": {
     "registry_supplier_count": 224,
-    "public_price_sources": 300,
-    "supply_source_gpu_pairs": 47,
+    "public_price_sources": 302,
+    "supply_source_gpu_pairs": 44,
     "quarantined_price_sources": 10,
     "tracked_gpu_families": 8
   },
   "price_sanity_status": "10 candidate price row(s) quarantined before public display",
   "history_window": {
     "days": 90,
-    "start": "2026-09-29",
-    "end": "2026-12-27",
+    "start": "2026-09-30",
+    "end": "2026-12-28",
     "method": "One point per UTC day: the median of provider-average USD/GPU-hour rates from that day's last inventory snapshot, using the same confidence, availability and sanity rules as the published averages. Days without a collected snapshot are omitted."
   },
   "gpu_market": [
     {
       "gpu_family": "H100",
-      "average_price_per_gpu_hour": 2.9922,
-      "median_price_per_gpu_hour": 2.6,
+      "average_price_per_gpu_hour": 3.0793,
+      "median_price_per_gpu_hour": 3.0149,
       "min_price_per_gpu_hour": 1.68,
       "max_price_per_gpu_hour": 5.49,
       "supply_source_count": 7,
-      "price_source_count": 18,
+      "price_source_count": 23,
       "availability_mix": [
         {
           "key": "on_demand_live",
           "label": "Live",
-          "count": 12
+          "count": 17
         },
         {
           "key": "on_demand_listed",
@@ -53,7 +53,7 @@
         {
           "key": "mentioned_only",
           "label": "Mentioned",
-          "count": 45
+          "count": 46
         }
       ],
       "regions": [
@@ -65,9 +65,9 @@
         "Japan"
       ],
       "observation_window": {
-        "oldest": "2026-12-27T17:02:18.871Z",
-        "newest": "2026-12-27T17:02:18.871Z",
-        "datedRows": 18,
+        "oldest": "2026-12-28T17:02:58.181Z",
+        "newest": "2026-12-28T17:02:58.181Z",
+        "datedRows": 23,
         "undatedRows": 0
       },
       "deployment_models": [
@@ -419,22 +419,26 @@
         [
           "2026-12-27",
           2.6
+        ],
+        [
+          "2026-12-28",
+          3.0149
         ]
       ]
     },
     {
       "gpu_family": "H200",
-      "average_price_per_gpu_hour": 3.1709,
+      "average_price_per_gpu_hour": 3.1728,
       "median_price_per_gpu_hour": 2.99,
       "min_price_per_gpu_hour": 2.6,
-      "max_price_per_gpu_hour": 5.2642,
+      "max_price_per_gpu_hour": 5.4313,
       "supply_source_count": 3,
-      "price_source_count": 58,
+      "price_source_count": 55,
       "availability_mix": [
         {
           "key": "on_demand_live",
           "label": "Live",
-          "count": 57
+          "count": 54
         },
         {
           "key": "on_demand_listed",
@@ -458,12 +462,12 @@
         "Europe",
         "India",
         "Japan",
-        "Canada, CA"
+        "Spain, ES"
       ],
       "observation_window": {
-        "oldest": "2026-12-27T17:02:18.871Z",
-        "newest": "2026-12-27T17:02:18.871Z",
-        "datedRows": 58,
+        "oldest": "2026-12-28T17:02:58.181Z",
+        "newest": "2026-12-28T17:02:58.181Z",
+        "datedRows": 55,
         "undatedRows": 0
       },
       "deployment_models": [
@@ -815,22 +819,26 @@
         [
           "2026-12-27",
           2.99
+        ],
+        [
+          "2026-12-28",
+          2.99
         ]
       ]
     },
     {
       "gpu_family": "B200",
-      "average_price_per_gpu_hour": 8.4236,
-      "median_price_per_gpu_hour": 8.4236,
-      "min_price_per_gpu_hour": 6.8627,
+      "average_price_per_gpu_hour": 8.1451,
+      "median_price_per_gpu_hour": 8.1451,
+      "min_price_per_gpu_hour": 6.2382,
       "max_price_per_gpu_hour": 15.0069,
       "supply_source_count": 1,
-      "price_source_count": 26,
+      "price_source_count": 35,
       "availability_mix": [
         {
           "key": "on_demand_live",
           "label": "Live",
-          "count": 27
+          "count": 36
         },
         {
           "key": "on_demand_listed",
@@ -845,7 +853,7 @@
         {
           "key": "mentioned_only",
           "label": "Mentioned",
-          "count": 26
+          "count": 27
         }
       ],
       "regions": [
@@ -854,12 +862,12 @@
         "Europe",
         "India",
         "Japan",
-        "United States, US"
+        "California, US"
       ],
       "observation_window": {
-        "oldest": "2026-12-27T17:02:18.871Z",
-        "newest": "2026-12-27T17:02:18.871Z",
-        "datedRows": 26,
+        "oldest": "2026-12-28T17:02:58.181Z",
+        "newest": "2026-12-28T17:02:58.181Z",
+        "datedRows": 35,
         "undatedRows": 0
       },
       "deployment_models": [
@@ -1179,22 +1187,26 @@
         [
           "2026-12-27",
           8.4236
+        ],
+        [
+          "2026-12-28",
+          8.1451
         ]
       ]
     },
     {
       "gpu_family": "B300",
-      "average_price_per_gpu_hour": 10.451,
-      "median_price_per_gpu_hour": 9.29,
+      "average_price_per_gpu_hour": 10.5083,
+      "median_price_per_gpu_hour": 9.5,
       "min_price_per_gpu_hour": 5.89,
       "max_price_per_gpu_hour": 17.802,
       "supply_source_count": 11,
-      "price_source_count": 38,
+      "price_source_count": 36,
       "availability_mix": [
         {
           "key": "on_demand_live",
           "label": "Live",
-          "count": 28
+          "count": 26
         },
         {
           "key": "on_demand_listed",
@@ -1222,8 +1234,8 @@
       ],
       "observation_window": {
         "oldest": "2026-11-02T00:00:00.000Z",
-        "newest": "2026-12-27T17:02:18.871Z",
-        "datedRows": 38,
+        "newest": "2026-12-28T17:02:58.181Z",
+        "datedRows": 36,
         "undatedRows": 0
       },
       "deployment_models": [
@@ -1575,13 +1587,17 @@
         [
           "2026-12-27",
           9.29
+        ],
+        [
+          "2026-12-28",
+          9.5
         ]
       ]
     },
     {
       "gpu_family": "GB300",
-      "average_price_per_gpu_hour": 15.0576,
-      "median_price_per_gpu_hour": 17.42,
+      "average_price_per_gpu_hour": 15.0009,
+      "median_price_per_gpu_hour": 17.25,
       "min_price_per_gpu_hour": 9.7528,
       "max_price_per_gpu_hour": 18,
       "supply_source_count": 3,
@@ -1616,7 +1632,7 @@
       ],
       "observation_window": {
         "oldest": "2026-11-02T00:00:00.000Z",
-        "newest": "2026-12-27T17:02:18.871Z",
+        "newest": "2026-12-28T17:02:58.181Z",
         "datedRows": 3,
         "undatedRows": 0
       },
@@ -1841,27 +1857,31 @@
         [
           "2026-12-27",
           17.42
+        ],
+        [
+          "2026-12-28",
+          17.25
         ]
       ]
     },
     {
       "gpu_family": "A100",
-      "average_price_per_gpu_hour": 1.8075,
-      "median_price_per_gpu_hour": 1.275,
-      "min_price_per_gpu_hour": 0.5348,
+      "average_price_per_gpu_hour": 1.8382,
+      "median_price_per_gpu_hour": 0.95,
+      "min_price_per_gpu_hour": 0.4815,
       "max_price_per_gpu_hour": 5.04,
-      "supply_source_count": 6,
-      "price_source_count": 67,
+      "supply_source_count": 5,
+      "price_source_count": 62,
       "availability_mix": [
         {
           "key": "on_demand_live",
           "label": "Live",
-          "count": 62
+          "count": 58
         },
         {
           "key": "on_demand_listed",
           "label": "Listed",
-          "count": 8
+          "count": 7
         },
         {
           "key": "reserved_capacity",
@@ -1883,9 +1903,9 @@
         "UK"
       ],
       "observation_window": {
-        "oldest": "2026-12-27T17:02:18.871Z",
-        "newest": "2026-12-27T17:02:18.871Z",
-        "datedRows": 67,
+        "oldest": "2026-12-28T17:02:58.181Z",
+        "newest": "2026-12-28T17:02:58.181Z",
+        "datedRows": 62,
         "undatedRows": 0
       },
       "deployment_models": [
@@ -2237,27 +2257,31 @@
         [
           "2026-12-27",
           1.275
+        ],
+        [
+          "2026-12-28",
+          0.95
         ]
       ]
     },
     {
       "gpu_family": "L40S",
-      "average_price_per_gpu_hour": 1.4034,
-      "median_price_per_gpu_hour": 0.89,
+      "average_price_per_gpu_hour": 1.4481,
+      "median_price_per_gpu_hour": 0.795,
       "min_price_per_gpu_hour": 0.6015,
       "max_price_per_gpu_hour": 3.51,
-      "supply_source_count": 5,
-      "price_source_count": 16,
+      "supply_source_count": 4,
+      "price_source_count": 11,
       "availability_mix": [
         {
           "key": "on_demand_live",
           "label": "Live",
-          "count": 11
+          "count": 7
         },
         {
           "key": "on_demand_listed",
           "label": "Listed",
-          "count": 6
+          "count": 5
         },
         {
           "key": "mentioned_only",
@@ -2268,15 +2292,14 @@
       "regions": [
         "India",
         "US",
-        "Spain, ES",
+        "Japan, JP",
         "Taiwan, TW",
-        "Texas, US",
-        "Quebec, CA"
+        "Florida, US"
       ],
       "observation_window": {
-        "oldest": "2026-12-27T17:02:18.871Z",
-        "newest": "2026-12-27T17:02:18.871Z",
-        "datedRows": 16,
+        "oldest": "2026-12-28T17:02:58.181Z",
+        "newest": "2026-12-28T17:02:58.181Z",
+        "datedRows": 11,
         "undatedRows": 0
       },
       "deployment_models": [
@@ -2628,22 +2651,26 @@
         [
           "2026-12-27",
           0.89
+        ],
+        [
+          "2026-12-28",
+          0.795
         ]
       ]
     },
     {
       "gpu_family": "RTX 5090",
-      "average_price_per_gpu_hour": 0.7125,
-      "median_price_per_gpu_hour": 0.7125,
-      "min_price_per_gpu_hour": 0.4477,
-      "max_price_per_gpu_hour": 1.2624,
+      "average_price_per_gpu_hour": 0.6946,
+      "median_price_per_gpu_hour": 0.6946,
+      "min_price_per_gpu_hour": 0.4015,
+      "max_price_per_gpu_hour": 1.2831,
       "supply_source_count": 2,
-      "price_source_count": 55,
+      "price_source_count": 59,
       "availability_mix": [
         {
           "key": "on_demand_live",
           "label": "Live",
-          "count": 54
+          "count": 58
         },
         {
           "key": "on_demand_listed",
@@ -2657,17 +2684,17 @@
         }
       ],
       "regions": [
-        "China, CN",
         "South Korea, KR",
-        "United Kingdom, GB",
-        "Wyoming, US",
-        "Taiwan, TW",
-        "Ukraine, UA"
+        "Minnesota, US",
+        "China, CN",
+        "Washington, US",
+        "Nevada, US",
+        "California, US"
       ],
       "observation_window": {
-        "oldest": "2026-12-27T17:02:18.871Z",
-        "newest": "2026-12-27T17:02:18.871Z",
-        "datedRows": 55,
+        "oldest": "2026-12-28T17:02:58.181Z",
+        "newest": "2026-12-28T17:02:58.181Z",
+        "datedRows": 59,
         "undatedRows": 0
       },
       "deployment_models": [
@@ -2684,7 +2711,6 @@
       "label": "US East",
       "gpus": [
         "H100",
-        "B200",
         "A100",
         "RTX 5090"
       ],
@@ -2692,18 +2718,18 @@
         {
           "key": "on_demand_live",
           "label": "Live",
-          "count": 5
+          "count": 3
         }
       ],
       "supply_source_count": 1,
-      "source_record_count": 5,
+      "source_record_count": 3,
       "observation_window": {
-        "oldest": "2026-12-27T17:02:18.871Z",
-        "newest": "2026-12-27T17:02:18.871Z",
-        "datedRows": 5,
+        "oldest": "2026-12-28T17:02:58.181Z",
+        "newest": "2026-12-28T17:02:58.181Z",
+        "datedRows": 3,
         "undatedRows": 0
       },
-      "live_or_listed_supply_sources": 5,
+      "live_or_listed_supply_sources": 3,
       "reserved_supply_sources": 0,
       "channel_summary": "Live or listed on-demand supply sources"
     },
@@ -2716,14 +2742,13 @@
         "B200",
         "B300",
         "A100",
-        "L40S",
         "RTX 5090"
       ],
       "availability_mix": [
         {
           "key": "on_demand_live",
           "label": "Live",
-          "count": 13
+          "count": 12
         },
         {
           "key": "reserved_capacity",
@@ -2732,14 +2757,14 @@
         }
       ],
       "supply_source_count": 2,
-      "source_record_count": 14,
+      "source_record_count": 13,
       "observation_window": {
-        "oldest": "2026-12-27T17:02:18.871Z",
-        "newest": "2026-12-27T17:02:18.871Z",
-        "datedRows": 14,
+        "oldest": "2026-12-28T17:02:58.181Z",
+        "newest": "2026-12-28T17:02:58.181Z",
+        "datedRows": 13,
         "undatedRows": 0
       },
-      "live_or_listed_supply_sources": 13,
+      "live_or_listed_supply_sources": 12,
       "reserved_supply_sources": 1,
       "channel_summary": "Live on-demand supply sources plus reserved capacity"
     },
@@ -2758,7 +2783,7 @@
         {
           "key": "on_demand_live",
           "label": "Live",
-          "count": 30
+          "count": 35
         },
         {
           "key": "reserved_capacity",
@@ -2767,14 +2792,14 @@
         }
       ],
       "supply_source_count": 2,
-      "source_record_count": 34,
+      "source_record_count": 39,
       "observation_window": {
-        "oldest": "2026-12-27T17:02:18.871Z",
-        "newest": "2026-12-27T17:02:18.871Z",
-        "datedRows": 34,
+        "oldest": "2026-12-28T17:02:58.181Z",
+        "newest": "2026-12-28T17:02:58.181Z",
+        "datedRows": 39,
         "undatedRows": 0
       },
-      "live_or_listed_supply_sources": 30,
+      "live_or_listed_supply_sources": 35,
       "reserved_supply_sources": 4,
       "channel_summary": "Live on-demand supply sources plus reserved capacity"
     },
@@ -2788,18 +2813,18 @@
         {
           "key": "on_demand_live",
           "label": "Live",
-          "count": 1
+          "count": 3
         }
       ],
       "supply_source_count": 1,
-      "source_record_count": 1,
+      "source_record_count": 3,
       "observation_window": {
-        "oldest": "2026-12-27T17:02:18.871Z",
-        "newest": "2026-12-27T17:02:18.871Z",
-        "datedRows": 1,
+        "oldest": "2026-12-28T17:02:58.181Z",
+        "newest": "2026-12-28T17:02:58.181Z",
+        "datedRows": 3,
         "undatedRows": 0
       },
-      "live_or_listed_supply_sources": 1,
+      "live_or_listed_supply_sources": 3,
       "reserved_supply_sources": 0,
       "channel_summary": "Live or listed on-demand supply sources"
     },
@@ -2825,8 +2850,8 @@
       "supply_source_count": 3,
       "source_record_count": 8,
       "observation_window": {
-        "oldest": "2026-12-27T17:02:18.871Z",
-        "newest": "2026-12-27T17:02:18.871Z",
+        "oldest": "2026-12-28T17:02:58.181Z",
+        "newest": "2026-12-28T17:02:58.181Z",
         "datedRows": 8,
         "undatedRows": 0
       },
@@ -2839,14 +2864,13 @@
       "label": "UK",
       "gpus": [
         "H200",
-        "A100",
-        "RTX 5090"
+        "A100"
       ],
       "availability_mix": [
         {
           "key": "on_demand_live",
           "label": "Live",
-          "count": 8
+          "count": 5
         },
         {
           "key": "mentioned_only",
@@ -2855,22 +2879,64 @@
         }
       ],
       "supply_source_count": 2,
-      "source_record_count": 9,
+      "source_record_count": 6,
       "observation_window": {
-        "oldest": "2026-12-27T17:02:18.871Z",
-        "newest": "2026-12-27T17:02:18.871Z",
-        "datedRows": 9,
+        "oldest": "2026-12-28T17:02:58.181Z",
+        "newest": "2026-12-28T17:02:58.181Z",
+        "datedRows": 6,
         "undatedRows": 0
       },
-      "live_or_listed_supply_sources": 8,
+      "live_or_listed_supply_sources": 5,
       "reserved_supply_sources": 0,
       "channel_summary": "Live or listed on-demand supply sources"
     },
     {
       "id": "germany",
       "label": "Germany",
+      "gpus": [],
+      "availability_mix": [],
+      "supply_source_count": 0,
+      "source_record_count": 0,
+      "observation_window": {
+        "oldest": null,
+        "newest": null,
+        "datedRows": 0,
+        "undatedRows": 0
+      },
+      "live_or_listed_supply_sources": 0,
+      "reserved_supply_sources": 0,
+      "channel_summary": "No current public supply source"
+    },
+    {
+      "id": "france",
+      "label": "France",
       "gpus": [
         "H200",
+        "RTX 5090"
+      ],
+      "availability_mix": [
+        {
+          "key": "on_demand_live",
+          "label": "Live",
+          "count": 6
+        }
+      ],
+      "supply_source_count": 1,
+      "source_record_count": 6,
+      "observation_window": {
+        "oldest": "2026-12-28T17:02:58.181Z",
+        "newest": "2026-12-28T17:02:58.181Z",
+        "datedRows": 6,
+        "undatedRows": 0
+      },
+      "live_or_listed_supply_sources": 6,
+      "reserved_supply_sources": 0,
+      "channel_summary": "Live or listed on-demand supply sources"
+    },
+    {
+      "id": "nordics",
+      "label": "Nordics",
+      "gpus": [
         "A100",
         "RTX 5090"
       ],
@@ -2884,8 +2950,8 @@
       "supply_source_count": 1,
       "source_record_count": 4,
       "observation_window": {
-        "oldest": "2026-12-27T17:02:18.871Z",
-        "newest": "2026-12-27T17:02:18.871Z",
+        "oldest": "2026-12-28T17:02:58.181Z",
+        "newest": "2026-12-28T17:02:58.181Z",
         "datedRows": 4,
         "undatedRows": 0
       },
@@ -2894,71 +2960,17 @@
       "channel_summary": "Live or listed on-demand supply sources"
     },
     {
-      "id": "france",
-      "label": "France",
+      "id": "spain",
+      "label": "Spain",
       "gpus": [
-        "H200",
-        "RTX 5090"
+        "H100",
+        "H200"
       ],
       "availability_mix": [
         {
           "key": "on_demand_live",
           "label": "Live",
           "count": 2
-        }
-      ],
-      "supply_source_count": 1,
-      "source_record_count": 2,
-      "observation_window": {
-        "oldest": "2026-12-27T17:02:18.871Z",
-        "newest": "2026-12-27T17:02:18.871Z",
-        "datedRows": 2,
-        "undatedRows": 0
-      },
-      "live_or_listed_supply_sources": 2,
-      "reserved_supply_sources": 0,
-      "channel_summary": "Live or listed on-demand supply sources"
-    },
-    {
-      "id": "nordics",
-      "label": "Nordics",
-      "gpus": [
-        "L40S",
-        "RTX 5090"
-      ],
-      "availability_mix": [
-        {
-          "key": "on_demand_live",
-          "label": "Live",
-          "count": 5
-        }
-      ],
-      "supply_source_count": 1,
-      "source_record_count": 5,
-      "observation_window": {
-        "oldest": "2026-12-27T17:02:18.871Z",
-        "newest": "2026-12-27T17:02:18.871Z",
-        "datedRows": 5,
-        "undatedRows": 0
-      },
-      "live_or_listed_supply_sources": 5,
-      "reserved_supply_sources": 0,
-      "channel_summary": "Live or listed on-demand supply sources"
-    },
-    {
-      "id": "spain",
-      "label": "Spain",
-      "gpus": [
-        "H100",
-        "H200",
-        "L40S",
-        "RTX 5090"
-      ],
-      "availability_mix": [
-        {
-          "key": "on_demand_live",
-          "label": "Live",
-          "count": 5
         },
         {
           "key": "mentioned_only",
@@ -2967,14 +2979,14 @@
         }
       ],
       "supply_source_count": 3,
-      "source_record_count": 7,
+      "source_record_count": 4,
       "observation_window": {
-        "oldest": "2026-12-27T17:02:18.871Z",
-        "newest": "2026-12-27T17:02:18.871Z",
-        "datedRows": 7,
+        "oldest": "2026-12-28T17:02:58.181Z",
+        "newest": "2026-12-28T17:02:58.181Z",
+        "datedRows": 4,
         "undatedRows": 0
       },
-      "live_or_listed_supply_sources": 5,
+      "live_or_listed_supply_sources": 2,
       "reserved_supply_sources": 0,
       "channel_summary": "Live or listed on-demand supply sources"
     },
@@ -3021,13 +3033,14 @@
         "B200",
         "B300",
         "A100",
-        "L40S"
+        "L40S",
+        "RTX 5090"
       ],
       "availability_mix": [
         {
           "key": "on_demand_live",
           "label": "Live",
-          "count": 9
+          "count": 8
         },
         {
           "key": "reserved_capacity",
@@ -3041,14 +3054,14 @@
         }
       ],
       "supply_source_count": 3,
-      "source_record_count": 16,
+      "source_record_count": 15,
       "observation_window": {
-        "oldest": "2026-12-27T17:02:18.871Z",
-        "newest": "2026-12-27T17:02:18.871Z",
-        "datedRows": 16,
+        "oldest": "2026-12-28T17:02:58.181Z",
+        "newest": "2026-12-28T17:02:58.181Z",
+        "datedRows": 15,
         "undatedRows": 0
       },
-      "live_or_listed_supply_sources": 9,
+      "live_or_listed_supply_sources": 8,
       "reserved_supply_sources": 1,
       "channel_summary": "Live on-demand supply sources plus reserved capacity"
     },
@@ -3093,13 +3106,14 @@
         "H100",
         "H200",
         "B200",
-        "A100"
+        "A100",
+        "L40S"
       ],
       "availability_mix": [
         {
           "key": "on_demand_live",
           "label": "Live",
-          "count": 10
+          "count": 15
         },
         {
           "key": "mentioned_only",
@@ -3108,14 +3122,14 @@
         }
       ],
       "supply_source_count": 3,
-      "source_record_count": 15,
+      "source_record_count": 20,
       "observation_window": {
-        "oldest": "2026-12-27T17:02:18.871Z",
-        "newest": "2026-12-27T17:02:18.871Z",
-        "datedRows": 15,
+        "oldest": "2026-12-28T17:02:58.181Z",
+        "newest": "2026-12-28T17:02:58.181Z",
+        "datedRows": 20,
         "undatedRows": 0
       },
-      "live_or_listed_supply_sources": 10,
+      "live_or_listed_supply_sources": 15,
       "reserved_supply_sources": 0,
       "channel_summary": "Live or listed on-demand supply sources"
     },
@@ -3140,7 +3154,7 @@
       "id": "taiwan",
       "label": "Taiwan",
       "gpus": [
-        "B300",
+        "H100",
         "A100",
         "L40S",
         "RTX 5090"
@@ -3149,37 +3163,46 @@
         {
           "key": "on_demand_live",
           "label": "Live",
-          "count": 10
+          "count": 13
         }
       ],
       "supply_source_count": 1,
-      "source_record_count": 10,
+      "source_record_count": 13,
       "observation_window": {
-        "oldest": "2026-12-27T17:02:18.871Z",
-        "newest": "2026-12-27T17:02:18.871Z",
-        "datedRows": 10,
+        "oldest": "2026-12-28T17:02:58.181Z",
+        "newest": "2026-12-28T17:02:58.181Z",
+        "datedRows": 13,
         "undatedRows": 0
       },
-      "live_or_listed_supply_sources": 10,
+      "live_or_listed_supply_sources": 13,
       "reserved_supply_sources": 0,
       "channel_summary": "Live or listed on-demand supply sources"
     },
     {
       "id": "australia",
       "label": "Australia",
-      "gpus": [],
-      "availability_mix": [],
-      "supply_source_count": 0,
-      "source_record_count": 0,
+      "gpus": [
+        "H100",
+        "H200"
+      ],
+      "availability_mix": [
+        {
+          "key": "on_demand_live",
+          "label": "Live",
+          "count": 2
+        }
+      ],
+      "supply_source_count": 1,
+      "source_record_count": 2,
       "observation_window": {
-        "oldest": null,
-        "newest": null,
-        "datedRows": 0,
+        "oldest": "2026-12-28T17:02:58.181Z",
+        "newest": "2026-12-28T17:02:58.181Z",
+        "datedRows": 2,
         "undatedRows": 0
       },
-      "live_or_listed_supply_sources": 0,
+      "live_or_listed_supply_sources": 2,
       "reserved_supply_sources": 0,
-      "channel_summary": "No current public supply source"
+      "channel_summary": "Live or listed on-demand supply sources"
     }
   ]
 }
